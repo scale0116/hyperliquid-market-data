@@ -124,7 +124,9 @@ def collect(output: Path, symbols: list[str] | None = None, lookback_minutes: in
         raise ValueError("lookback_minutes must be between 1 and 1000")
     if file_format not in {"parquet", "csv.gz"}:
         raise ValueError("file_format must be parquet or csv.gz")
-    selected = sorted({item.upper() for item in symbols}) if symbols else discover_symbols()
+    selected = sorted({item.upper() for item in symbols}) if symbols else (
+        discover_hyperliquid_symbols() if tuple(venues) == ("hyperliquid",) else discover_symbols()
+    )
     if not selected:
         raise RuntimeError("No shared active symbols were found")
     invalid_venues = set(venues) - {"hyperliquid", "binance"}

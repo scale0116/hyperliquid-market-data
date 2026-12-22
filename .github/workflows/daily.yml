@@ -17,20 +17,51 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install .
-      - name: Collect recent public candles
-        run: market-data-collect --output data --lookback-minutes 1000 --venues hyperliquid
-      - name: Upload data artifact for 30 days
+      - name: Collect recent Hyperliquid candles
+        run: |
+          rm -rf .daily-incoming
+          market-data-collect --output .daily-incoming --lookback-minutes 1000 --venues hyperliquid --format parquet
+      - name: Merge into monthly history and rebuild manifest
+        run: |
+          python scripts/merge_hyperliquid_history.py \
+            --incoming .daily-incoming \
+            --history data/hyperliquid/history
+      - name: Validate published history
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import pandas as pd
+
+          root = Path("data/hyperliquid/history")
+          manifest = json.loads((root / "manifest.json").read_text())
+          files = sorted(root.glob("symbol=*/year=*/month=*/candles.parquet"))
+          assert len(files) == manifest["file_count"]
+          rows = 0
+          for path in files:
+              frame = pd.read_parquet(path)
+              assert list(frame.columns) == manifest["columns"]
+              assert not frame[["symbol", "minute_ms"]].duplicated().any()
+              rows += len(frame)
+          assert rows == manifest["total_rows"]
+          print(json.dumps({k: manifest[k] for k in ("file_count", "symbol_count", "total_rows")}, indent=2))
+          PY
+      - name: Upload daily collection artifact
         uses: actions/upload-artifact@v4
         with:
           name: hyperliquid-market-data-${{ github.run_id }}
-          path: data/
+          path: |
+            .daily-incoming/latest_report.json
+            data/hyperliquid/history/manifest.json
           retention-days: 30
-      - name: Commit public snapshot and coverage manifest
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Commit updated history and manifest
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add data/hyperliquid snapshot.json
-          git diff --cached --quiet || git commit -m "Update Hyperliquid market data snapshot"
-          git push
+          git add data/hyperliquid/history
+          if git diff --cached --quiet; then
+            echo "No new history rows"
+          else
+            git commit -m "Update Hyperliquid historical candles"
+            git push
+          fi

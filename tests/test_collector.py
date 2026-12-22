@@ -1,9 +1,16 @@
 from pathlib import Path
+import importlib.util
 
 import pandas as pd
 import pytest
 
 from marketdata import collector
+
+
+MERGER_PATH = Path(__file__).parents[1] / "scripts" / "merge_hyperliquid_history.py"
+MERGER_SPEC = importlib.util.spec_from_file_location("merge_hyperliquid_history", MERGER_PATH)
+MERGER = importlib.util.module_from_spec(MERGER_SPEC)
+MERGER_SPEC.loader.exec_module(MERGER)
 
 
 def test_discovery_uses_only_active_shared_symbols(monkeypatch):
@@ -60,3 +67,28 @@ def test_quality_report_exposes_missing_minutes_without_filling_them():
     assert report["returned_rows"] == 2
     assert report["missing_minutes"] == 1
     assert not report["complete_requested_window"]
+
+
+def test_history_merge_deduplicates_and_splits_months(tmp_path):
+    incoming = tmp_path / "incoming"
+    history = tmp_path / "history"
+    (incoming / "hyperliquid").mkdir(parents=True)
+    old = pd.DataFrame([{
+        "venue": "hyperliquid", "symbol": "AAPL", "minute_ms": 1798761540000,
+        "open": 1, "high": 2, "low": 0.5, "close": 1.5, "volume": 3, "source": "old",
+    }])
+    old_path = history / "symbol=AAPL" / "year=2026" / "month=12" / "candles.parquet"
+    old_path.parent.mkdir(parents=True)
+    old.to_parquet(old_path, index=False)
+    new = pd.DataFrame([
+        {"venue": "hyperliquid", "symbol": "AAPL", "minute_utc": "2026-12-31T23:59:00Z", "open": 9, "high": 9, "low": 9, "close": 9, "volume": 9, "source": "new"},
+        {"venue": "hyperliquid", "symbol": "AAPL", "minute_utc": "2027-01-01T00:00:00Z", "open": 2, "high": 3, "low": 1, "close": 2.5, "volume": 4, "source": "new"},
+    ])
+    new.to_parquet(incoming / "hyperliquid" / "AAPL_1m.parquet", index=False)
+
+    result = MERGER.merge(incoming, history)
+
+    assert result["partitions_updated"] == 2
+    assert result["total_rows"] == 2
+    assert len(pd.read_parquet(history / "symbol=AAPL" / "year=2026" / "month=12" / "candles.parquet")) == 1
+    assert len(pd.read_parquet(history / "symbol=AAPL" / "year=2027" / "month=01" / "candles.parquet")) == 1
