@@ -106,6 +106,22 @@ def _atomic_write(frame: pd.DataFrame, path: Path) -> None:
         temp.unlink(missing_ok=True)
 
 
+def quality_report(frame: pd.DataFrame, requested_start_ms: int, requested_end_ms: int) -> dict[str, Any]:
+    expected = max(0, (requested_end_ms - requested_start_ms) // 60_000 + 1)
+    if frame.empty:
+        return {"requested_minutes": expected, "returned_rows": 0, "missing_minutes": expected,
+                "first_utc": None, "last_utc": None, "complete_requested_window": False}
+    times = pd.to_datetime(frame["minute_utc"], utc=True)
+    observed = set((times.astype("int64") // 60_000_000).astype(int))
+    expected_minutes = set(range(requested_start_ms // 60_000, requested_end_ms // 60_000 + 1))
+    missing = len(expected_minutes - observed)
+    return {
+        "requested_minutes": expected, "returned_rows": len(frame), "missing_minutes": missing,
+        "first_utc": times.min().isoformat(), "last_utc": times.max().isoformat(),
+        "complete_requested_window": missing == 0,
+    }
+
+
 def collect(output: Path, symbols: list[str] | None = None, lookback_minutes: int = 1000,
             file_format: str = "parquet", venues: tuple[str, ...] = ("hyperliquid", "binance")) -> dict[str, Any]:
     if lookback_minutes < 1 or lookback_minutes > 1000:
@@ -144,11 +160,13 @@ def collect(output: Path, symbols: list[str] | None = None, lookback_minutes: in
                 combined["minute_utc"] = pd.to_datetime(combined["minute_utc"], utc=True)
                 combined = combined.drop_duplicates(["venue", "symbol", "minute_utc"], keep="last").sort_values("minute_utc")
             _atomic_write(combined.loc[:, COLUMNS], target)
+            coverage = quality_report(frame, start_ms, end_ms)
             reports.append({
                 "venue": venue, "symbol": symbol, "rows_received": len(frame),
                 "total_rows": len(combined),
                 "first_utc": str(combined.minute_utc.min()) if not combined.empty else None,
                 "last_utc": str(combined.minute_utc.max()) if not combined.empty else None,
+                "coverage": coverage,
             })
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),

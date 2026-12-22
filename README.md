@@ -25,7 +25,7 @@ To choose symbols instead of discovering currently shared markets:
 market-data-collect --output ./data --symbols AAPL,TSLA --venues hyperliquid
 ```
 
-Files are stored by exchange and symbol. Parquet is the default; use `--format csv.gz` for compressed CSV. Each run also writes `latest_report.json`.
+Files are stored by exchange and symbol. Parquet is the default; use `--format csv.gz` for compressed CSV. Each run also writes `latest_report.json`, including requested minutes, returned rows, and missing minutes for every venue/symbol. Missing intervals are reported, never synthetically filled.
 
 ## Daily GitHub run
 

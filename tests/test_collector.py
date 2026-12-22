@@ -51,3 +51,12 @@ def test_collect_saves_only_requested_venue_and_merges_without_duplicates(tmp_pa
 def test_invalid_lookback_is_rejected(tmp_path):
     with pytest.raises(ValueError, match="lookback_minutes"):
         collector.collect(tmp_path, symbols=["AAPL"], lookback_minutes=1001)
+
+
+def test_quality_report_exposes_missing_minutes_without_filling_them():
+    frame = pd.DataFrame({"minute_utc": ["2026-01-01T00:00:00+00:00", "2026-01-01T00:02:00+00:00"]})
+    report = collector.quality_report(frame, 1767225600000, 1767225720000)
+    assert report["requested_minutes"] == 3
+    assert report["returned_rows"] == 2
+    assert report["missing_minutes"] == 1
+    assert not report["complete_requested_window"]
