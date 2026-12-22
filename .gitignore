@@ -4,5 +4,8 @@ __pycache__/
 build/
 dist/
 *.egg-info/
-data/
+data/*
+!data/hyperliquid/
+data/hyperliquid/*
+!data/hyperliquid/*.csv.gz
 .pytest_cache/

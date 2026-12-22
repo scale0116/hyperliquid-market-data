@@ -37,26 +37,22 @@ def request_json(method: str, url: str, **kwargs: Any) -> Any:
     raise RuntimeError("request retry limit reached")
 
 
+
+def discover_hyperliquid_symbols() -> list[str]:
+    data = request_json("POST", HYPERLIQUID_INFO, json={"type": "metaAndAssetCtxs", "dex": "xyz"})
+    if not isinstance(data, list) or not data or not isinstance(data[0].get("universe"), list):
+        raise ValueError("Invalid Hyperliquid market list")
+    return sorted({str(row["name"]).split(":", 1)[-1] for row in data[0]["universe"]
+                   if str(row.get("name", "")).startswith("xyz:") and not row.get("isDelisted", False)})
+
+
 def discover_symbols() -> list[str]:
     """Return currently trading Binance USDT perpetuals also listed on Hyperliquid xyz."""
     bn = request_json("GET", BINANCE_INFO)
-    hl = request_json("POST", HYPERLIQUID_INFO, json={"type": "metaAndAssetCtxs", "dex": "xyz"})
-    if not isinstance(bn, dict) or not isinstance(bn.get("symbols"), list):
-        raise ValueError("Invalid Binance exchange information")
-    if not isinstance(hl, list) or not hl or not isinstance(hl[0].get("universe"), list):
-        raise ValueError("Invalid Hyperliquid market list")
-    bn_symbols = {
-        row["baseAsset"].upper() for row in bn["symbols"]
-        if row.get("quoteAsset") == "USDT"
-        and row.get("contractType") == "TRADIFI_PERPETUAL"
-        and row.get("status") == "TRADING"
-    }
-    hl_symbols = {
-        str(row.get("name", "")).split(":", 1)[-1].upper()
-        for row in hl[0]["universe"]
-        if str(row.get("name", "")).startswith("xyz:") and not row.get("isDelisted", False)
-    }
-    return sorted(bn_symbols & hl_symbols)
+    bn_symbols = {row["baseAsset"].upper() for row in bn["symbols"]
+                  if row.get("quoteAsset") == "USDT" and row.get("contractType") == "TRADIFI_PERPETUAL"
+                  and row.get("status") == "TRADING"}
+    return sorted(bn_symbols & {symbol.upper() for symbol in discover_hyperliquid_symbols()})
 
 
 def candle_rows(venue: str, symbol: str, start_ms: int, end_ms: int) -> list[dict[str, Any]]:
