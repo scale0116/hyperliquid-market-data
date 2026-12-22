@@ -15,7 +15,7 @@ from marketdata.collector import HYPERLIQUID_INFO, candle_rows, discover_hyperli
 
 
 def main() -> int:
-    lookback = 60
+    lookback = 5000
     end_ms = int(datetime.now(timezone.utc).timestamp() * 1000) // 60_000 * 60_000 - 60_000
     start_ms = end_ms - (lookback - 1) * 60_000
     symbols = discover_hyperliquid_symbols()

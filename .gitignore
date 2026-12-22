@@ -8,4 +8,7 @@ data/*
 !data/hyperliquid/
 data/hyperliquid/*
 !data/hyperliquid/*.csv.gz
+!data/hyperliquid/history/
+!data/hyperliquid/history/**/*.parquet
+!data/hyperliquid/history/manifest.json
 .pytest_cache/
