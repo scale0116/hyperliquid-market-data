@@ -16,17 +16,32 @@ BINANCE_INFO = "https://fapi.binance.com/fapi/v1/exchangeInfo"
 BINANCE_KLINES = "https://fapi.binance.com/fapi/v1/klines"
 HYPERLIQUID_INFO = "https://api.hyperliquid.xyz/info"
 COLUMNS = ["venue", "symbol", "minute_utc", "open", "high", "low", "close", "volume", "source"]
+MIN_REQUEST_INTERVAL_SECONDS = 1.0
+_last_request_at = 0.0
 
 
 def request_json(method: str, url: str, **kwargs: Any) -> Any:
-    """Request public exchange data with bounded retries."""
+    """Request public exchange data with bounded retries and a shared pacing interval."""
+    global _last_request_at
     for attempt in range(5):
+        wait = MIN_REQUEST_INTERVAL_SECONDS - (time.monotonic() - _last_request_at)
+        if wait > 0:
+            time.sleep(wait)
         try:
             response = requests.request(method, url, timeout=30, **kwargs)
+            _last_request_at = time.monotonic()
             if response.status_code in {418, 429, 500, 502, 503, 504}:
                 if attempt == 4:
                     response.raise_for_status()
-                time.sleep(min(30, 2**attempt))
+                retry_after = response.headers.get("Retry-After")
+                if response.status_code in {418, 429} and retry_after:
+                    try:
+                        delay = min(120, max(1, float(retry_after)))
+                    except ValueError:
+                        delay = min(30, 2**attempt)
+                else:
+                    delay = min(30, 2**attempt)
+                time.sleep(delay)
                 continue
             response.raise_for_status()
             return response.json()
@@ -35,7 +50,6 @@ def request_json(method: str, url: str, **kwargs: Any) -> Any:
                 raise
             time.sleep(min(30, 2**attempt))
     raise RuntimeError("request retry limit reached")
-
 
 
 def discover_hyperliquid_symbols() -> list[str]:
@@ -61,24 +75,19 @@ def candle_rows(venue: str, symbol: str, start_ms: int, end_ms: int) -> list[dic
             "symbol": f"{symbol}USDT", "interval": "1m", "startTime": start_ms,
             "endTime": end_ms, "limit": 1000,
         })
-        return [{
-            "venue": venue, "symbol": symbol,
-            "minute_utc": datetime.fromtimestamp(int(row[0]) / 1000, timezone.utc).isoformat(),
-            "open": float(row[1]), "high": float(row[2]), "low": float(row[3]),
-            "close": float(row[4]), "volume": float(row[5]), "source": "Binance public API",
-        } for row in raw]
+        return [{"venue": venue, "symbol": symbol,
+                 "minute_utc": datetime.fromtimestamp(int(row[0]) / 1000, timezone.utc).isoformat(),
+                 "open": float(row[1]), "high": float(row[2]), "low": float(row[3]),
+                 "close": float(row[4]), "volume": float(row[5]), "source": "Binance public API"} for row in raw]
     if venue == "hyperliquid":
         raw = request_json("POST", HYPERLIQUID_INFO, json={
-            "type": "candleSnapshot", "req": {
-                "coin": f"xyz:{symbol}", "interval": "1m", "startTime": start_ms, "endTime": end_ms,
-            },
+            "type": "candleSnapshot", "req": {"coin": f"xyz:{symbol}", "interval": "1m",
+                                                   "startTime": start_ms, "endTime": end_ms},
         })
-        return [{
-            "venue": venue, "symbol": symbol,
-            "minute_utc": datetime.fromtimestamp(int(row["t"]) / 1000, timezone.utc).isoformat(),
-            "open": float(row["o"]), "high": float(row["h"]), "low": float(row["l"]),
-            "close": float(row["c"]), "volume": float(row["v"]), "source": "Hyperliquid public API",
-        } for row in raw]
+        return [{"venue": venue, "symbol": symbol,
+                 "minute_utc": datetime.fromtimestamp(int(row["t"]) / 1000, timezone.utc).isoformat(),
+                 "open": float(row["o"]), "high": float(row["h"]), "low": float(row["l"]),
+                 "close": float(row["c"]), "volume": float(row["v"]), "source": "Hyperliquid public API"} for row in raw]
     raise ValueError(f"Unsupported venue: {venue}")
 
 
@@ -111,22 +120,19 @@ def quality_report(frame: pd.DataFrame, requested_start_ms: int, requested_end_m
     observed = set((times.astype("int64") // 60_000_000).astype(int))
     expected_minutes = set(range(requested_start_ms // 60_000, requested_end_ms // 60_000 + 1))
     missing = len(expected_minutes - observed)
-    return {
-        "requested_minutes": expected, "returned_rows": len(frame), "missing_minutes": missing,
-        "first_utc": times.min().isoformat(), "last_utc": times.max().isoformat(),
-        "complete_requested_window": missing == 0,
-    }
+    return {"requested_minutes": expected, "returned_rows": len(frame), "missing_minutes": missing,
+            "first_utc": times.min().isoformat(), "last_utc": times.max().isoformat(),
+            "complete_requested_window": missing == 0}
 
 
 def collect(output: Path, symbols: list[str] | None = None, lookback_minutes: int = 1000,
             file_format: str = "parquet", venues: tuple[str, ...] = ("hyperliquid", "binance")) -> dict[str, Any]:
-    if lookback_minutes < 1 or lookback_minutes > 1000:
-        raise ValueError("lookback_minutes must be between 1 and 1000")
+    if lookback_minutes < 1 or lookback_minutes > 5000:
+        raise ValueError("lookback_minutes must be between 1 and 5000")
     if file_format not in {"parquet", "csv.gz"}:
         raise ValueError("file_format must be parquet or csv.gz")
     selected = sorted({item.upper() for item in symbols}) if symbols else (
-        discover_hyperliquid_symbols() if tuple(venues) == ("hyperliquid",) else discover_symbols()
-    )
+        discover_hyperliquid_symbols() if tuple(venues) == ("hyperliquid",) else discover_symbols())
     if not selected:
         raise RuntimeError("No shared active symbols were found")
     invalid_venues = set(venues) - {"hyperliquid", "binance"}
@@ -134,10 +140,17 @@ def collect(output: Path, symbols: list[str] | None = None, lookback_minutes: in
         raise ValueError(f"Unsupported venues: {sorted(invalid_venues)}")
     end_ms = (int(time.time() * 1000) // 60_000 - 1) * 60_000
     start_ms = end_ms - (lookback_minutes - 1) * 60_000
-    reports = []
+    reports, failures = [], []
     for symbol in selected:
         for venue in venues:
-            rows = candle_rows(venue, symbol, start_ms, end_ms)
+            try:
+                rows = candle_rows(venue, symbol, start_ms, end_ms)
+            except Exception as exc:
+                failures.append({"venue": venue, "symbol": symbol, "error": f"{type(exc).__name__}: {exc}"})
+                reports.append({"venue": venue, "symbol": symbol, "rows_received": 0, "total_rows": 0,
+                                "first_utc": None, "last_utc": None,
+                                "coverage": quality_report(pd.DataFrame(columns=COLUMNS), start_ms, end_ms)})
+                continue
             frame = pd.DataFrame(rows, columns=COLUMNS)
             if not frame.empty:
                 frame["minute_utc"] = pd.to_datetime(frame["minute_utc"], utc=True)
@@ -158,20 +171,14 @@ def collect(output: Path, symbols: list[str] | None = None, lookback_minutes: in
                 combined["minute_utc"] = pd.to_datetime(combined["minute_utc"], utc=True)
                 combined = combined.drop_duplicates(["venue", "symbol", "minute_utc"], keep="last").sort_values("minute_utc")
             _atomic_write(combined.loc[:, COLUMNS], target)
-            coverage = quality_report(frame, start_ms, end_ms)
-            reports.append({
-                "venue": venue, "symbol": symbol, "rows_received": len(frame),
-                "total_rows": len(combined),
-                "first_utc": str(combined.minute_utc.min()) if not combined.empty else None,
-                "last_utc": str(combined.minute_utc.max()) if not combined.empty else None,
-                "coverage": coverage,
-            })
-    report = {
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
-        "requested_lookback_minutes": lookback_minutes,
-        "symbols": selected,
-        "results": reports,
-    }
+            reports.append({"venue": venue, "symbol": symbol, "rows_received": len(frame),
+                            "total_rows": len(combined),
+                            "first_utc": str(combined.minute_utc.min()) if not combined.empty else None,
+                            "last_utc": str(combined.minute_utc.max()) if not combined.empty else None,
+                            "coverage": quality_report(frame, start_ms, end_ms)})
+    report = {"generated_at_utc": datetime.now(timezone.utc).isoformat(),
+              "requested_lookback_minutes": lookback_minutes, "symbols": selected,
+              "failed_markets": failures, "results": reports}
     output.mkdir(parents=True, exist_ok=True)
     (output / "latest_report.json").write_text(json.dumps(report, indent=2) + "\n")
     return report

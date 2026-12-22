@@ -57,7 +57,7 @@ def test_collect_saves_only_requested_venue_and_merges_without_duplicates(tmp_pa
 
 def test_invalid_lookback_is_rejected(tmp_path):
     with pytest.raises(ValueError, match="lookback_minutes"):
-        collector.collect(tmp_path, symbols=["AAPL"], lookback_minutes=1001)
+        collector.collect(tmp_path, symbols=["AAPL"], lookback_minutes=5001)
 
 
 def test_quality_report_exposes_missing_minutes_without_filling_them():

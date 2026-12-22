@@ -20,7 +20,25 @@ jobs:
       - name: Collect recent Hyperliquid candles
         run: |
           rm -rf .daily-incoming
-          market-data-collect --output .daily-incoming --lookback-minutes 1000 --venues hyperliquid --format parquet
+          market-data-collect --output .daily-incoming --lookback-minutes 2880 --venues hyperliquid --format parquet
+      - name: Verify daily collection window and market coverage
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          report = json.loads(Path(".daily-incoming/latest_report.json").read_text())
+          assert report["requested_lookback_minutes"] == 2880, report["requested_lookback_minutes"]
+          assert report["results"], "collection report has no market results"
+          assert set(report["symbols"]) == {item["symbol"] for item in report["results"]}, "market results do not match discovered symbols"
+          assert not report["failed_markets"], f"failed markets: {report['failed_markets']}"
+          for item in report["results"]:
+              coverage = item["coverage"]
+              assert coverage["requested_minutes"] == 2880, (item["symbol"], coverage)
+              assert coverage["returned_rows"] > 0, (item["symbol"], coverage)
+          print(f"Verified 48-hour request across {len(report['results'])} markets")
+          PY
+
       - name: Merge into monthly history and rebuild manifest
         run: |
           python scripts/merge_hyperliquid_history.py \
