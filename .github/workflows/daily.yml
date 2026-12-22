@@ -1,0 +1,27 @@
+name: Daily public market data collection
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install .
+      - name: Collect recent public candles
+        run: market-data-collect --output data --lookback-minutes 1000 --venues hyperliquid
+      - name: Upload data artifact for 30 days
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperliquid-market-data-${{ github.run_id }}
+          path: data/
+          retention-days: 30
