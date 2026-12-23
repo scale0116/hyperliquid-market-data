@@ -3,8 +3,9 @@ name: Daily public market data collection
 on:
   workflow_dispatch:
   schedule:
-    # GitHub 对整点附近的 scheduled workflow 更容易延迟；固定在低峰的 02:47 UTC。
-    - cron: "47 2 * * *"
+    # 北京时间每天 12:00 和 24:00（UTC 04:00 和 16:00）各运行一次。
+    - cron: "0 4 * * *"
+    - cron: "0 16 * * *"
 
 permissions:
   contents: write
