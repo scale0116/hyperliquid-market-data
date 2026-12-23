@@ -33,7 +33,7 @@ The repository combines a published historical panel with a scheduled public-API
 | Partition layout | `symbol=<SYMBOL>/year=<YYYY>/month=<MM>/candles.parquet` |
 | Public schema | `venue`, `symbol`, `minute_ms`, `open`, `high`, `low`, `close`, `volume`, `source` |
 | Coverage and hashes | [`data/hyperliquid/history/manifest.json`](data/hyperliquid/history/manifest.json) |
-| Collection schedule | Daily at 02:17 UTC (10:17 Asia/Shanghai) via GitHub Actions |
+| Collection schedule | Daily at 02:47 UTC (10:47 Asia/Shanghai) via GitHub Actions |
 | API source | Hyperliquid public Info endpoint, `candleSnapshot` |
 
 Counts and time bounds change as the daily workflow publishes new data. The manifest is the authoritative source for the current file count, symbol count, row count, per-file ranges, byte sizes, and checksums.
