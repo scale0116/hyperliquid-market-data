@@ -1,7 +1,7 @@
 {
   "dataset": "Hyperliquid 1-minute candles",
   "source": "Hyperliquid public candleSnapshot API, merged with previously published history",
-  "updated_at_utc": "2026-12-23T04:02:20.862251+00:00",
+  "updated_at_utc": "2026-12-23T11:18:19.041133+00:00",
   "format": "Parquet Zstandard",
   "columns": [
     "venue",
@@ -20,11 +20,11 @@
   ],
   "file_count": 811,
   "symbol_count": 141,
-  "total_rows": 27370087,
-  "total_bytes": 304798462,
+  "total_rows": 27429987,
+  "total_bytes": 305462271,
   "first_minute_ms": 1764118560000,
-  "last_minute_ms": 1797998220000,
-  "incoming_rows_merged": 392569,
+  "last_minute_ms": 1798024320000,
+  "incoming_rows_merged": 394578,
   "files": [
     {
       "file": "data/hyperliquid/history/symbol=AAOI/year=2026/month=08/candles.parquet",
@@ -65,11 +65,11 @@
     {
       "file": "data/hyperliquid/history/symbol=AAOI/year=2026/month=12/candles.parquet",
       "symbol": "AAOI",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 482047,
-      "sha256": "537873bdab668d6bb6f6240c68fe968cad823957a368bef14118863bd8792af8"
+      "last_minute_ms": 1798024320000,
+      "bytes": 490229,
+      "sha256": "1b6e4bba1821f987f9d8943ef6baa09d83a6ec67f5734ebccded8a1cecce4898"
     },
     {
       "file": "data/hyperliquid/history/symbol=AAPL/year=2025/month=11/candles.parquet",
@@ -191,29 +191,29 @@
     {
       "file": "data/hyperliquid/history/symbol=AAPL/year=2026/month=12/candles.parquet",
       "symbol": "AAPL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 483646,
-      "sha256": "cba7bf2ac5bcc3e0635b1ca5b0dfd534f939a13f6f3eb8e95a18fa35271e96d6"
+      "last_minute_ms": 1798024320000,
+      "bytes": 489539,
+      "sha256": "6e28218fd834e12a6b8f5f23b6a78b7cfc3c4bd933c2e0889d205ddf3253a8d6"
     },
     {
       "file": "data/hyperliquid/history/symbol=ACN/year=2026/month=12/candles.parquet",
       "symbol": "ACN",
-      "rows": 19340,
+      "rows": 19625,
       "first_minute_ms": 1796829960000,
-      "last_minute_ms": 1797990300000,
-      "bytes": 108923,
-      "sha256": "3e9525008355d848c4061592973705d9bb7b506ebcb7b563822a2577e40c6428"
+      "last_minute_ms": 1798007400000,
+      "bytes": 110255,
+      "sha256": "95159e1776ad9ae1f2ed0fa6c6a5df1daafc9361915ca6791b6f18d09052cfe3"
     },
     {
       "file": "data/hyperliquid/history/symbol=ADVANTEST/year=2026/month=12/candles.parquet",
       "symbol": "ADVANTEST",
-      "rows": 1210,
+      "rows": 1461,
       "first_minute_ms": 1797925560000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 14032,
-      "sha256": "64823679778bef4747c8d46cb90b611af14ac081d7997bee930d886b4d3ea246"
+      "last_minute_ms": 1798013160000,
+      "bytes": 15322,
+      "sha256": "3b291e9193f94ae0da544629ef1596b214a74dc37829fdfe19fe78a7a3fa2d22"
     },
     {
       "file": "data/hyperliquid/history/symbol=AMAT/year=2026/month=06/candles.parquet",
@@ -272,11 +272,11 @@
     {
       "file": "data/hyperliquid/history/symbol=AMAT/year=2026/month=12/candles.parquet",
       "symbol": "AMAT",
-      "rows": 31890,
+      "rows": 32335,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797996540000,
-      "bytes": 276863,
-      "sha256": "c87c86a371665d3dad1717855eed82ce5b055a21f377cf165929885a089df97e"
+      "last_minute_ms": 1798023240000,
+      "bytes": 280198,
+      "sha256": "71a2b5be0ed25cda71b14cc2bbc2925b50940bf01b6f17543fdfd3e03719bc71"
     },
     {
       "file": "data/hyperliquid/history/symbol=AMD/year=2025/month=12/candles.parquet",
@@ -389,20 +389,20 @@
     {
       "file": "data/hyperliquid/history/symbol=AMD/year=2026/month=12/candles.parquet",
       "symbol": "AMD",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 567444,
-      "sha256": "11dde7c0a201cff712d5b87b2ab3e1cd6639b8f1d3c56ad099da4f586d71d8c4"
+      "last_minute_ms": 1798024320000,
+      "bytes": 574511,
+      "sha256": "07646053ddc91dab65bca5a9ae65490277cf25cefe215a94498d640f3771e01a"
     },
     {
       "file": "data/hyperliquid/history/symbol=AMEC/year=2026/month=12/candles.parquet",
       "symbol": "AMEC",
-      "rows": 1232,
+      "rows": 1636,
       "first_minute_ms": 1797921900000,
-      "last_minute_ms": 1797995760000,
-      "bytes": 12475,
-      "sha256": "d6214565781bd3acd60cd22a22270080faf859a34dd6b69b1633123d9ffe7331"
+      "last_minute_ms": 1798020000000,
+      "bytes": 14219,
+      "sha256": "b6f5e4276346042c9a3e14e6bb3a0b108f6791efa7243e6ba9efe14f141b80db"
     },
     {
       "file": "data/hyperliquid/history/symbol=AMZN/year=2025/month=11/candles.parquet",
@@ -524,11 +524,11 @@
     {
       "file": "data/hyperliquid/history/symbol=AMZN/year=2026/month=12/candles.parquet",
       "symbol": "AMZN",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 483303,
-      "sha256": "9b244513c36bcdd20766f61a8b742f6651da1b1ee50e251ffd9ed5ce166d42c2"
+      "last_minute_ms": 1798024320000,
+      "bytes": 489585,
+      "sha256": "c1785317dc19d83a0110cf4f7157b2c12da6bf94c3ea911d8cfb6d98d370ea38"
     },
     {
       "file": "data/hyperliquid/history/symbol=ANT/year=2026/month=11/candles.parquet",
@@ -542,20 +542,20 @@
     {
       "file": "data/hyperliquid/history/symbol=ANT/year=2026/month=12/candles.parquet",
       "symbol": "ANT",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 564159,
-      "sha256": "75c31ad0d35a7925ae09e0e21cb24464c4cbd2c4ccc0283c4dd66fbe8777307c"
+      "last_minute_ms": 1798024320000,
+      "bytes": 571367,
+      "sha256": "5bb6930f1e3d61dd3c5c9563008243b9842d0cd659cf9554eda8df78f13e3280"
     },
     {
       "file": "data/hyperliquid/history/symbol=APP/year=2026/month=12/candles.parquet",
       "symbol": "APP",
-      "rows": 19764,
+      "rows": 20195,
       "first_minute_ms": 1796809140000,
-      "last_minute_ms": 1797994920000,
-      "bytes": 125302,
-      "sha256": "0d9f3cdb567b1eea1d453ae9a535c33038332f6a3b02b2963ff2ae71cb3fa71a"
+      "last_minute_ms": 1798020780000,
+      "bytes": 128191,
+      "sha256": "aac818a57296eff86d65ba6e9861edfe404af1b55e9faadf92c6663c166c3e54"
     },
     {
       "file": "data/hyperliquid/history/symbol=ARM/year=2026/month=05/candles.parquet",
@@ -623,11 +623,11 @@
     {
       "file": "data/hyperliquid/history/symbol=ARM/year=2026/month=12/candles.parquet",
       "symbol": "ARM",
-      "rows": 31916,
+      "rows": 32352,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 425383,
-      "sha256": "d9f0c43652b8c20b7e3c0fbcff796e6a268489edbc324e8cf1aa5831659e3776"
+      "last_minute_ms": 1798024260000,
+      "bytes": 430486,
+      "sha256": "0f0bdac29a6406c31dc6397c73e5eeda9ba76039f2dc192d539b9be5c909b7d1"
     },
     {
       "file": "data/hyperliquid/history/symbol=ASML/year=2026/month=06/candles.parquet",
@@ -686,11 +686,11 @@
     {
       "file": "data/hyperliquid/history/symbol=ASML/year=2026/month=12/candles.parquet",
       "symbol": "ASML",
-      "rows": 31915,
+      "rows": 32344,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998040000,
-      "bytes": 292417,
-      "sha256": "f05886420c36ce26a10d3627ba332f57acd0ef421a180e6028e49ea05c9b9bc1"
+      "last_minute_ms": 1798023780000,
+      "bytes": 295748,
+      "sha256": "01008d28e092e6d883fe350f5092d7323979f8f927a89bb1b34a0250d9e8b097"
     },
     {
       "file": "data/hyperliquid/history/symbol=AVGO/year=2026/month=06/candles.parquet",
@@ -749,11 +749,11 @@
     {
       "file": "data/hyperliquid/history/symbol=AVGO/year=2026/month=12/candles.parquet",
       "symbol": "AVGO",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 460803,
-      "sha256": "29ba6b86368113fb3498f2c1ae30d6f6ca664daf624cbd3f99153e9506a2855e"
+      "last_minute_ms": 1798024320000,
+      "bytes": 465971,
+      "sha256": "dfc23a0615c54061c77b67a3564dbfbccb401589273882094c760eb0591fb1c3"
     },
     {
       "file": "data/hyperliquid/history/symbol=BABA/year=2026/month=01/candles.parquet",
@@ -857,20 +857,20 @@
     {
       "file": "data/hyperliquid/history/symbol=BABA/year=2026/month=12/candles.parquet",
       "symbol": "BABA",
-      "rows": 31917,
+      "rows": 32345,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998160000,
-      "bytes": 466153,
-      "sha256": "b3368a6b54d21989902422a4ba59d7aaeb92dff6cb45241dad9d0f1e8614871c"
+      "last_minute_ms": 1798023840000,
+      "bytes": 472622,
+      "sha256": "db17541db89aadacfd75a608567d3878f70499c394caa6b2971c808b7dc799e1"
     },
     {
       "file": "data/hyperliquid/history/symbol=BB/year=2026/month=12/candles.parquet",
       "symbol": "BB",
-      "rows": 3994,
+      "rows": 4419,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998040000,
-      "bytes": 52439,
-      "sha256": "92603b6d8fb90d9194b4ec63dfb9d4618fb04f854fdc27e91ec65a920a24a889"
+      "last_minute_ms": 1798023540000,
+      "bytes": 56483,
+      "sha256": "d4c4aa80a58c431527be99f0ff95f8dedeb23460922179477de991910d54073d"
     },
     {
       "file": "data/hyperliquid/history/symbol=BE/year=2026/month=06/candles.parquet",
@@ -929,20 +929,20 @@
     {
       "file": "data/hyperliquid/history/symbol=BE/year=2026/month=12/candles.parquet",
       "symbol": "BE",
-      "rows": 31918,
+      "rows": 32351,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 450325,
-      "sha256": "d38fffe65989292686e78abc986e504f0ca9556be91fba75440dd18c473c16a1"
+      "last_minute_ms": 1798024200000,
+      "bytes": 455961,
+      "sha256": "191e090045ba8c07f5ca22cfe63a7ae621afdd708bac58fde1aa4f958e606269"
     },
     {
       "file": "data/hyperliquid/history/symbol=BIRD/year=2026/month=12/candles.parquet",
       "symbol": "BIRD",
-      "rows": 3994,
+      "rows": 4411,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998040000,
-      "bytes": 37297,
-      "sha256": "6170ba91d689b193ef60d957ee199c9c70f24c37019bf7647503fcec3fc30934"
+      "last_minute_ms": 1798023060000,
+      "bytes": 40086,
+      "sha256": "24e418776eb04026f9a6ada9be55eb722bea2089482d43c53008739625e889d8"
     },
     {
       "file": "data/hyperliquid/history/symbol=BMNR/year=2026/month=09/candles.parquet",
@@ -974,11 +974,11 @@
     {
       "file": "data/hyperliquid/history/symbol=BMNR/year=2026/month=12/candles.parquet",
       "symbol": "BMNR",
-      "rows": 31904,
+      "rows": 32345,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997380000,
-      "bytes": 340886,
-      "sha256": "4242c24875db65dc315ac7069d201b5b75c65973eb7082d031d473b24aa75318"
+      "last_minute_ms": 1798023840000,
+      "bytes": 344439,
+      "sha256": "d703e4ce987b1c821bf12c9cb8d63a8e064e4b865a1054c816c6fa3fdf4c3754"
     },
     {
       "file": "data/hyperliquid/history/symbol=BOT/year=2026/month=06/candles.parquet",
@@ -1037,20 +1037,20 @@
     {
       "file": "data/hyperliquid/history/symbol=BOT/year=2026/month=12/candles.parquet",
       "symbol": "BOT",
-      "rows": 31913,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997920000,
-      "bytes": 358234,
-      "sha256": "90d66096310d8a960d6b16c87d7e653dfe0ba63d0b515cfa34aca07bf2976daa"
+      "last_minute_ms": 1798024320000,
+      "bytes": 361883,
+      "sha256": "a0f34f45e53ccbb22df3f992f8247012e4287be64220b8ccc823bccb525d75ed"
     },
     {
       "file": "data/hyperliquid/history/symbol=BRENTOIL/year=2026/month=12/candles.parquet",
       "symbol": "BRENTOIL",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 82391,
-      "sha256": "530804f380dada600eb097d856054b70bb7d69fb362ead585d8aff4b748bc431"
+      "last_minute_ms": 1798024320000,
+      "bytes": 92501,
+      "sha256": "118050caca3b67361ad59788f0074a7501076e395a57a979d437e7bfa7ada842"
     },
     {
       "file": "data/hyperliquid/history/symbol=BX/year=2026/month=05/candles.parquet",
@@ -1118,20 +1118,20 @@
     {
       "file": "data/hyperliquid/history/symbol=BX/year=2026/month=12/candles.parquet",
       "symbol": "BX",
-      "rows": 31911,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997800000,
-      "bytes": 220780,
-      "sha256": "dba360084a4437b82d5266b84a2171f28d03bebab2629c1930fecdba756fe00d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 223125,
+      "sha256": "a12fcc8236b8b94058859d6a5ab5dcf9e79c5fb03764782134d818225c0a5929"
     },
     {
       "file": "data/hyperliquid/history/symbol=CAMBRICON/year=2026/month=12/candles.parquet",
       "symbol": "CAMBRICON",
-      "rows": 3954,
+      "rows": 4128,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797995640000,
-      "bytes": 24924,
-      "sha256": "ed526c3d3403ce27bb815c1bd8b61b1dfd3236b0a2bd32bc57cb5980e7a91d9a"
+      "last_minute_ms": 1798006080000,
+      "bytes": 26153,
+      "sha256": "9c463d781dd439fd53dba23436895fa8e2ecc35fa9587d42cdb8e8ad0cb99bf2"
     },
     {
       "file": "data/hyperliquid/history/symbol=CBRS/year=2026/month=05/candles.parquet",
@@ -1199,11 +1199,11 @@
     {
       "file": "data/hyperliquid/history/symbol=CBRS/year=2026/month=12/candles.parquet",
       "symbol": "CBRS",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 491956,
-      "sha256": "dd5e06df44c759de2afa3381e95f27461b6a25f29899beb1758644e801bc7970"
+      "last_minute_ms": 1798024320000,
+      "bytes": 497866,
+      "sha256": "b848fc2df416c848eb626f1136f4646dbaae9dc3c62fe04fbee24cc88dbca93d"
     },
     {
       "file": "data/hyperliquid/history/symbol=CL/year=2026/month=01/candles.parquet",
@@ -1307,20 +1307,20 @@
     {
       "file": "data/hyperliquid/history/symbol=CL/year=2026/month=12/candles.parquet",
       "symbol": "CL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 616605,
-      "sha256": "2836f120fa5f228dc690f413053e8171ccbc9731480d3c19ccf8adde682b1211"
+      "last_minute_ms": 1798024320000,
+      "bytes": 624154,
+      "sha256": "73a95ed651e33208603ffd5be514495d90f54fb7a387eb771fdc838a16bbe7bf"
     },
     {
       "file": "data/hyperliquid/history/symbol=COHR/year=2026/month=12/candles.parquet",
       "symbol": "COHR",
-      "rows": 19738,
+      "rows": 20158,
       "first_minute_ms": 1796812860000,
-      "last_minute_ms": 1797997080000,
-      "bytes": 121986,
-      "sha256": "36e166fb8364223b46c4e06c48e1a16203e1ab1ffacc7b4fb1ac6f6a540876da"
+      "last_minute_ms": 1798022280000,
+      "bytes": 125449,
+      "sha256": "0198216e41f0eb3e5390fb8140115936f099ee4b10945c7719b2e6ec2e2aece5"
     },
     {
       "file": "data/hyperliquid/history/symbol=COIN/year=2025/month=11/candles.parquet",
@@ -1442,11 +1442,11 @@
     {
       "file": "data/hyperliquid/history/symbol=COIN/year=2026/month=12/candles.parquet",
       "symbol": "COIN",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 605596,
-      "sha256": "81502cda970be912ed8d4b9364b53674274631ade51ffcba21b26851198846e7"
+      "last_minute_ms": 1798024320000,
+      "bytes": 611950,
+      "sha256": "71b29c0bcec63b2854a7b476df67b0497a2cbbad9f5320c4ac8620842bae7e27"
     },
     {
       "file": "data/hyperliquid/history/symbol=COPPER/year=2026/month=01/candles.parquet",
@@ -1550,11 +1550,11 @@
     {
       "file": "data/hyperliquid/history/symbol=COPPER/year=2026/month=12/candles.parquet",
       "symbol": "COPPER",
-      "rows": 31917,
+      "rows": 32349,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998160000,
-      "bytes": 454712,
-      "sha256": "d42daab9c20e9133ea5047e20d3041edca6e7915edf1dc09baa233a438bf8ba5"
+      "last_minute_ms": 1798024080000,
+      "bytes": 459547,
+      "sha256": "a20cee726c2dd2f4f802adc66b5930633307b6979f9053d94e9c53759408fffb"
     },
     {
       "file": "data/hyperliquid/history/symbol=COST/year=2026/month=03/candles.parquet",
@@ -1640,11 +1640,11 @@
     {
       "file": "data/hyperliquid/history/symbol=COST/year=2026/month=12/candles.parquet",
       "symbol": "COST",
-      "rows": 31912,
+      "rows": 32343,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997860000,
-      "bytes": 303290,
-      "sha256": "f1a5991ad58ec2af0decfe12af67292de657a3d7266ff578b849e09e5b7ab02b"
+      "last_minute_ms": 1798023720000,
+      "bytes": 306354,
+      "sha256": "9abda07139e7f898a24f659d39a6a18b7b83465c356d9e6d19fd50d819306065"
     },
     {
       "file": "data/hyperliquid/history/symbol=CRCL/year=2025/month=12/candles.parquet",
@@ -1757,11 +1757,11 @@
     {
       "file": "data/hyperliquid/history/symbol=CRCL/year=2026/month=12/candles.parquet",
       "symbol": "CRCL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 642008,
-      "sha256": "a01698cb23850e6d180d8e5e079bbf7b527d9cae62e65f2e252f08aec3355add"
+      "last_minute_ms": 1798024320000,
+      "bytes": 649351,
+      "sha256": "3433890e3c01abb9ead0384eaedc188d5000c75682ac00a7511be96765d2b725"
     },
     {
       "file": "data/hyperliquid/history/symbol=CRWD/year=2026/month=08/candles.parquet",
@@ -1802,11 +1802,11 @@
     {
       "file": "data/hyperliquid/history/symbol=CRWD/year=2026/month=12/candles.parquet",
       "symbol": "CRWD",
-      "rows": 31918,
+      "rows": 32345,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 387272,
-      "sha256": "079a0624600ed78e93d5d497b9d8fe99bafe5b49730495ecb8d50de127ba0d4b"
+      "last_minute_ms": 1798023840000,
+      "bytes": 393710,
+      "sha256": "0e17e48272acedde9aed38f18392792d5a2d65eae3b73ce4f5a2ea029d13e11e"
     },
     {
       "file": "data/hyperliquid/history/symbol=CRWV/year=2026/month=01/candles.parquet",
@@ -1910,20 +1910,20 @@
     {
       "file": "data/hyperliquid/history/symbol=CRWV/year=2026/month=12/candles.parquet",
       "symbol": "CRWV",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 621372,
-      "sha256": "77a8a47ef62867f6cd461fbe09dedee3de5d6df4a39d394d319b30f21b3c24f5"
+      "last_minute_ms": 1798024320000,
+      "bytes": 627688,
+      "sha256": "d2ebb89f4f7d16b08aa7d4497bf610cf10a2f6ad2e699de8835246842c359571"
     },
     {
       "file": "data/hyperliquid/history/symbol=CVX/year=2026/month=12/candles.parquet",
       "symbol": "CVX",
-      "rows": 3946,
+      "rows": 4422,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797995160000,
-      "bytes": 28585,
-      "sha256": "f91087a69991c298e329619c71fc95af2ede5c2f43c82ad9dfbd2685a2c2afff"
+      "last_minute_ms": 1798023720000,
+      "bytes": 31849,
+      "sha256": "a9143aefbd0002de6bdf0070f5812baf79c4a5b62b0961a47d95df21f5124ea8"
     },
     {
       "file": "data/hyperliquid/history/symbol=CXMT/year=2026/month=08/candles.parquet",
@@ -1964,11 +1964,11 @@
     {
       "file": "data/hyperliquid/history/symbol=CXMT/year=2026/month=12/candles.parquet",
       "symbol": "CXMT",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 536119,
-      "sha256": "142ca8876dcb01c628ed6a6367ebf3b737ad2efa034346aeef87cea9f0a43ad7"
+      "last_minute_ms": 1798024320000,
+      "bytes": 544911,
+      "sha256": "ef4e360be17f765f25f201e0b41ba202e831b64ac54b05c0b9058ebe5f8078ca"
     },
     {
       "file": "data/hyperliquid/history/symbol=DELL/year=2026/month=06/candles.parquet",
@@ -2027,11 +2027,11 @@
     {
       "file": "data/hyperliquid/history/symbol=DELL/year=2026/month=12/candles.parquet",
       "symbol": "DELL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 435381,
-      "sha256": "1bf049a44fb556c8685701091080774b109fedd94f4a1ca9cd51814d82362f79"
+      "last_minute_ms": 1798024320000,
+      "bytes": 440348,
+      "sha256": "48b73952f920b8f3321b54dfb020fecea6fd80331a29cd655d0bdc7488d2708f"
     },
     {
       "file": "data/hyperliquid/history/symbol=DKNG/year=2026/month=03/candles.parquet",
@@ -2117,11 +2117,11 @@
     {
       "file": "data/hyperliquid/history/symbol=DKNG/year=2026/month=12/candles.parquet",
       "symbol": "DKNG",
-      "rows": 31836,
+      "rows": 32344,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797993300000,
-      "bytes": 219922,
-      "sha256": "0db8c3dbca0714cb43ef045312f9d38bb05dd79e7fae0203a035ec17a4af3315"
+      "last_minute_ms": 1798023780000,
+      "bytes": 222870,
+      "sha256": "f2cca85cb47655e96fdb445b895088c4e4267658993fea57f56cd75480382523"
     },
     {
       "file": "data/hyperliquid/history/symbol=DRAM/year=2026/month=05/candles.parquet",
@@ -2189,11 +2189,11 @@
     {
       "file": "data/hyperliquid/history/symbol=DRAM/year=2026/month=12/candles.parquet",
       "symbol": "DRAM",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 520504,
-      "sha256": "33b5951fb524950500c3195c8fb6470881e2fbe734dd5c3dd8aa04480741fc9e"
+      "last_minute_ms": 1798024320000,
+      "bytes": 526306,
+      "sha256": "9b715656c128326a56260f015a12b5f1b2f3a7a1cfbada3ed7154db3ce3be4c1"
     },
     {
       "file": "data/hyperliquid/history/symbol=EBAY/year=2026/month=05/candles.parquet",
@@ -2261,20 +2261,20 @@
     {
       "file": "data/hyperliquid/history/symbol=EBAY/year=2026/month=12/candles.parquet",
       "symbol": "EBAY",
-      "rows": 31807,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797991560000,
-      "bytes": 218937,
-      "sha256": "20d39e0921035fb1e67901f5a9b747bb1401e367b5b71bb97ea0123f717ec16e"
+      "last_minute_ms": 1798024320000,
+      "bytes": 221668,
+      "sha256": "4300e1cba55f388b9c8a22979501577fca76b90e07ff42a35a055e7159563c18"
     },
     {
       "file": "data/hyperliquid/history/symbol=EUR/year=2026/month=12/candles.parquet",
       "symbol": "EUR",
-      "rows": 3997,
+      "rows": 4429,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 40621,
-      "sha256": "7b761a7a188de6cded9b9296749294493b70d6c59a3f07957f47d573f8a0c134"
+      "last_minute_ms": 1798024140000,
+      "bytes": 44525,
+      "sha256": "511f0bfdeeae2652669bca0f5107ede132bf05ec636a2f9548c9b73316240665"
     },
     {
       "file": "data/hyperliquid/history/symbol=EWJ/year=2026/month=03/candles.parquet",
@@ -2360,11 +2360,11 @@
     {
       "file": "data/hyperliquid/history/symbol=EWJ/year=2026/month=12/candles.parquet",
       "symbol": "EWJ",
-      "rows": 31867,
+      "rows": 32337,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797995160000,
-      "bytes": 260895,
-      "sha256": "317bbc20b552cc453735d504f7b70924a6c9a87bc263796d09fe493406e5c8a7"
+      "last_minute_ms": 1798023360000,
+      "bytes": 264089,
+      "sha256": "3b94faa15921aa7c8d60a849819575f9b6a06a09a9a7c91009d9e61b59ba3edd"
     },
     {
       "file": "data/hyperliquid/history/symbol=EWT/year=2026/month=05/candles.parquet",
@@ -2432,11 +2432,11 @@
     {
       "file": "data/hyperliquid/history/symbol=EWT/year=2026/month=12/candles.parquet",
       "symbol": "EWT",
-      "rows": 31910,
+      "rows": 32302,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997740000,
-      "bytes": 373354,
-      "sha256": "f79d1a949752400e85c892b511ae056e02fd1949a5210dcc0a8f3ff91a1fe557"
+      "last_minute_ms": 1798021260000,
+      "bytes": 376465,
+      "sha256": "be8496f77c58482817021d5e10853e6e9b1dc7a230700bf1f647faebfd53deef"
     },
     {
       "file": "data/hyperliquid/history/symbol=EWY/year=2026/month=03/candles.parquet",
@@ -2522,11 +2522,11 @@
     {
       "file": "data/hyperliquid/history/symbol=EWY/year=2026/month=12/candles.parquet",
       "symbol": "EWY",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 513852,
-      "sha256": "fad952d428b7457ba1ed0b8097e43e6d68687d146588e3479259a36e5c4cafc4"
+      "last_minute_ms": 1798024320000,
+      "bytes": 519978,
+      "sha256": "f6c6ced2c9f38381211b36aa8b276348c223c1dbff97d5d76b3574a81868314e"
     },
     {
       "file": "data/hyperliquid/history/symbol=EWZ/year=2026/month=05/candles.parquet",
@@ -2594,20 +2594,20 @@
     {
       "file": "data/hyperliquid/history/symbol=EWZ/year=2026/month=12/candles.parquet",
       "symbol": "EWZ",
-      "rows": 31837,
+      "rows": 32343,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797993360000,
-      "bytes": 358395,
-      "sha256": "ad6748356d851dd88d1a3d43d60f8d7a9ed707f1fd5956b5bb94a1e3d8afe8b1"
+      "last_minute_ms": 1798023720000,
+      "bytes": 361300,
+      "sha256": "424001369ebf8a234e21b4c558b1603c36aadbad529ff21ad7a31a5fe2e47d44"
     },
     {
       "file": "data/hyperliquid/history/symbol=GBP/year=2026/month=12/candles.parquet",
       "symbol": "GBP",
-      "rows": 3997,
+      "rows": 4401,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 30537,
-      "sha256": "d3c9ea71daf7331810b6cd3e43076648cb60a6a3d67e787552064b2c8b6cef2d"
+      "last_minute_ms": 1798022460000,
+      "bytes": 33009,
+      "sha256": "b8590bfa73dcb82af99f460802c2dcc059d836a535fc1ca11e241b03aea6bc78"
     },
     {
       "file": "data/hyperliquid/history/symbol=GEV/year=2026/month=08/candles.parquet",
@@ -2648,11 +2648,11 @@
     {
       "file": "data/hyperliquid/history/symbol=GEV/year=2026/month=12/candles.parquet",
       "symbol": "GEV",
-      "rows": 31897,
+      "rows": 32338,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797996960000,
-      "bytes": 240013,
-      "sha256": "aaa79c3d0306da5a89da309ffd0b27652a18f8b94ecb656dceff3357e5422ba9"
+      "last_minute_ms": 1798023420000,
+      "bytes": 242666,
+      "sha256": "8e82ab7ca181061a943ce175173d93f6b5d7641b26f4c94f3c6fe48b864a6ee4"
     },
     {
       "file": "data/hyperliquid/history/symbol=GIGADEV/year=2026/month=08/candles.parquet",
@@ -2693,11 +2693,11 @@
     {
       "file": "data/hyperliquid/history/symbol=GIGADEV/year=2026/month=12/candles.parquet",
       "symbol": "GIGADEV",
-      "rows": 31918,
+      "rows": 32345,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 391070,
-      "sha256": "7e8946a98ce2e28ac87d85336b045397e6acc4d1acba2119c37f11a3214714b9"
+      "last_minute_ms": 1798023840000,
+      "bytes": 397286,
+      "sha256": "628a55f6bccc5d2e3b41d4edf42d60ebab5774fa32265f5709e42cebc9a1526a"
     },
     {
       "file": "data/hyperliquid/history/symbol=GLW/year=2026/month=10/candles.parquet",
@@ -2720,11 +2720,11 @@
     {
       "file": "data/hyperliquid/history/symbol=GLW/year=2026/month=12/candles.parquet",
       "symbol": "GLW",
-      "rows": 31910,
+      "rows": 32324,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997740000,
-      "bytes": 224331,
-      "sha256": "42ef50956cda6ac09f390e7558fcd975819463a3a8562ae1e092ef76636b270a"
+      "last_minute_ms": 1798022580000,
+      "bytes": 227145,
+      "sha256": "f01aa97b1e90d63e468bb94c7eaeb579b6ef96b565708c9ea937022cbb0b86ad"
     },
     {
       "file": "data/hyperliquid/history/symbol=GME/year=2026/month=05/candles.parquet",
@@ -2792,20 +2792,20 @@
     {
       "file": "data/hyperliquid/history/symbol=GME/year=2026/month=12/candles.parquet",
       "symbol": "GME",
-      "rows": 31886,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797996300000,
-      "bytes": 343815,
-      "sha256": "4f4ca6b2c685395bcc676fb9ef492f2ad2c2908671af94e4a385209ce28055ff"
+      "last_minute_ms": 1798024320000,
+      "bytes": 346986,
+      "sha256": "1b6b884f19d2a6e9a46f6d8951dc8e6afc54ce0d16c3ec32a2c89140ec3fcdef"
     },
     {
       "file": "data/hyperliquid/history/symbol=GOLD/year=2026/month=12/candles.parquet",
       "symbol": "GOLD",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 67309,
-      "sha256": "1e58420330e0652360bbc06cfeda6908c0a39b77d3dffe75555f82c7585e01c6"
+      "last_minute_ms": 1798024320000,
+      "bytes": 73951,
+      "sha256": "69146ee7d3388e797ae177f1e39304a79ca7158d72792077dd6019bbb83e8b47"
     },
     {
       "file": "data/hyperliquid/history/symbol=GOOGL/year=2025/month=11/candles.parquet",
@@ -2927,11 +2927,11 @@
     {
       "file": "data/hyperliquid/history/symbol=GOOGL/year=2026/month=12/candles.parquet",
       "symbol": "GOOGL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 541938,
-      "sha256": "290c40c5b26bfce53727991192829c9c7b389507971035188e2f01389b0b6958"
+      "last_minute_ms": 1798024320000,
+      "bytes": 548473,
+      "sha256": "556b5c9b0b37fef82f207c6fb6f073eb9f248fdcde05b90bf151833d95845fbb"
     },
     {
       "file": "data/hyperliquid/history/symbol=HIMS/year=2026/month=03/candles.parquet",
@@ -3017,20 +3017,20 @@
     {
       "file": "data/hyperliquid/history/symbol=HIMS/year=2026/month=12/candles.parquet",
       "symbol": "HIMS",
-      "rows": 31918,
+      "rows": 32349,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 353956,
-      "sha256": "99eff0b4c1c21332062a48ccdd450583030a8e20f9b178b58cd12a70f879b385"
+      "last_minute_ms": 1798024080000,
+      "bytes": 357726,
+      "sha256": "85454521fae1743f40e5c32b8de82207fc2abdf219e060ec0565f3b77ba33496"
     },
     {
       "file": "data/hyperliquid/history/symbol=HO/year=2026/month=12/candles.parquet",
       "symbol": "HO",
-      "rows": 3987,
+      "rows": 4379,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797997620000,
-      "bytes": 27875,
-      "sha256": "d8f4447a68d45bea9193c9a1d62929cd0ce336709c29937a32b2ef27ad078261"
+      "last_minute_ms": 1798021140000,
+      "bytes": 30109,
+      "sha256": "93ca761fdab9fd9f868536c54d301fe7b3d14ea815b91eb754efc94ce8addbc7"
     },
     {
       "file": "data/hyperliquid/history/symbol=HOOD/year=2025/month=11/candles.parquet",
@@ -3152,11 +3152,11 @@
     {
       "file": "data/hyperliquid/history/symbol=HOOD/year=2026/month=12/candles.parquet",
       "symbol": "HOOD",
-      "rows": 31916,
+      "rows": 32349,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 579330,
-      "sha256": "ea25e7565d25eb44caf809215fae3f667d066075c23e974b0c58d7a846f325e9"
+      "last_minute_ms": 1798024080000,
+      "bytes": 586752,
+      "sha256": "6e57d998053e3429606cc55ec356a45c2291003d3c5fce71a028e99ac529ea50"
     },
     {
       "file": "data/hyperliquid/history/symbol=HYUNDAI/year=2026/month=02/candles.parquet",
@@ -3251,20 +3251,20 @@
     {
       "file": "data/hyperliquid/history/symbol=HYUNDAI/year=2026/month=12/candles.parquet",
       "symbol": "HYUNDAI",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 307157,
-      "sha256": "e3e9be1e2a789913fe6d216b19ab29aa130b29e4ee626329628ae4fd595bff61"
+      "last_minute_ms": 1798024320000,
+      "bytes": 311283,
+      "sha256": "6d70a12a150c01886677b66dd92c41e35ea71f28382a1d21cba064c276b6a531"
     },
     {
       "file": "data/hyperliquid/history/symbol=IBIDEN/year=2026/month=12/candles.parquet",
       "symbol": "IBIDEN",
-      "rows": 1335,
+      "rows": 1434,
       "first_minute_ms": 1797918060000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 13580,
-      "sha256": "74449d0255e16273a9fb8711222ceca204b3b4f82abe5205e9d06d51460938be"
+      "last_minute_ms": 1798004040000,
+      "bytes": 14525,
+      "sha256": "b2efa4669cc99d15c9055f9e4710c193532f5df7d6807177ba8b6f7b404d4cfd"
     },
     {
       "file": "data/hyperliquid/history/symbol=IBM/year=2026/month=06/candles.parquet",
@@ -3323,11 +3323,11 @@
     {
       "file": "data/hyperliquid/history/symbol=IBM/year=2026/month=12/candles.parquet",
       "symbol": "IBM",
-      "rows": 31916,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 324564,
-      "sha256": "9988a6f206b7515154f424365f2af666bed8d2dbddcd06acd91c78cc8b0d7965"
+      "last_minute_ms": 1798024320000,
+      "bytes": 327543,
+      "sha256": "5e3f3b42a43e51c7168127132a76088bc7057f9155922e7217742ed82a25800a"
     },
     {
       "file": "data/hyperliquid/history/symbol=ICE/year=2026/month=12/candles.parquet",
@@ -3449,11 +3449,11 @@
     {
       "file": "data/hyperliquid/history/symbol=INTC/year=2026/month=12/candles.parquet",
       "symbol": "INTC",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 592065,
-      "sha256": "988a883e28ab4ee662e633bf597d291c3cc744dad25fde6891fdd541264ce28d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 598892,
+      "sha256": "cf1c6b8559410b6fc536cb0472e499bb163b97c8a1c9170b9c4ca73018ce98a0"
     },
     {
       "file": "data/hyperliquid/history/symbol=IREN/year=2026/month=08/candles.parquet",
@@ -3494,47 +3494,47 @@
     {
       "file": "data/hyperliquid/history/symbol=IREN/year=2026/month=12/candles.parquet",
       "symbol": "IREN",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 496141,
-      "sha256": "034cbf88ae875b6e8d8f78da51b32ced80b45ae74aa6ea230ee56bdf8043449a"
+      "last_minute_ms": 1798024320000,
+      "bytes": 501748,
+      "sha256": "c509714aaeb35217aa75a330d76166ec9632fbbaa3afb5a42f2645f7b10ec386"
     },
     {
       "file": "data/hyperliquid/history/symbol=JIO/year=2026/month=12/candles.parquet",
       "symbol": "JIO",
-      "rows": 3990,
+      "rows": 4428,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797997800000,
-      "bytes": 27726,
-      "sha256": "25b5f695e8a3dead9224ce65463950aa444a3cc4eb293a165a4e948f3afd141f"
+      "last_minute_ms": 1798024080000,
+      "bytes": 30909,
+      "sha256": "40021c4dfb3484d9450456c35208e4504e93468f3336668a74c9f316b3239d77"
     },
     {
       "file": "data/hyperliquid/history/symbol=JP225/year=2026/month=12/candles.parquet",
       "symbol": "JP225",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 48139,
-      "sha256": "9b7b5b1232b024269a8c2c93afebdf2fa4508facb2ab90430cc013eb6722f6d8"
+      "last_minute_ms": 1798024320000,
+      "bytes": 52949,
+      "sha256": "4d87deb4b4e5b811f2c906986411c68b20087a6585cfc1d22e32a97e3dc6a5a8"
     },
     {
       "file": "data/hyperliquid/history/symbol=JPY/year=2026/month=12/candles.parquet",
       "symbol": "JPY",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 38850,
-      "sha256": "d57f0c982ba14e559b483e3bfde69b88b62051873a8016374af971d17de291e8"
+      "last_minute_ms": 1798024320000,
+      "bytes": 42548,
+      "sha256": "e20cd3c5924cbfdd6bade01a78fcd74c5a8ece2b86a61c45bb37cf06afb8d9ff"
     },
     {
       "file": "data/hyperliquid/history/symbol=KIOXIA/year=2026/month=12/candles.parquet",
       "symbol": "KIOXIA",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 96378,
-      "sha256": "867baaa88847a81ed59b542cf76e4a4bca8434e1d182a5c8a10aaf79682be0b8"
+      "last_minute_ms": 1798024320000,
+      "bytes": 104355,
+      "sha256": "7c8597e3ffb6ce005b573387515970f42951296a16aa3f7b126e6fb29a5b17bd"
     },
     {
       "file": "data/hyperliquid/history/symbol=KORU/year=2026/month=08/candles.parquet",
@@ -3575,29 +3575,29 @@
     {
       "file": "data/hyperliquid/history/symbol=KORU/year=2026/month=12/candles.parquet",
       "symbol": "KORU",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 764563,
-      "sha256": "c8a4cbf540e97848fd6b2bf3b5767d3420af7258ec7f4bab67567fb908cd2b3d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 772032,
+      "sha256": "8e97b33d0c902baf6ba36614b67518469eed1119d48b637e881765ff8f75968f"
     },
     {
       "file": "data/hyperliquid/history/symbol=KR200/year=2026/month=12/candles.parquet",
       "symbol": "KR200",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 49151,
-      "sha256": "deaba80663e255005ef09f8f03140dafd422229f9abae7a2054543dabcca6a91"
+      "last_minute_ms": 1798024320000,
+      "bytes": 53037,
+      "sha256": "99c2359eff3f49456c33c939c987914a62d77c61caa440933bd9ea23354ab884"
     },
     {
       "file": "data/hyperliquid/history/symbol=KRE/year=2026/month=12/candles.parquet",
       "symbol": "KRE",
-      "rows": 3985,
+      "rows": 4404,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797997500000,
-      "bytes": 28005,
-      "sha256": "72b1f2ba70b062dfce97afd464d1cc64660c90f9e620eeec923b42b508a64b96"
+      "last_minute_ms": 1798022640000,
+      "bytes": 31175,
+      "sha256": "9be7f1e7d5ef33fee9137057662e59e83d2699d8af7e34ab8d1b66538835d6d8"
     },
     {
       "file": "data/hyperliquid/history/symbol=KSTR/year=2026/month=09/candles.parquet",
@@ -3629,11 +3629,11 @@
     {
       "file": "data/hyperliquid/history/symbol=KSTR/year=2026/month=12/candles.parquet",
       "symbol": "KSTR",
-      "rows": 31915,
+      "rows": 32302,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998040000,
-      "bytes": 212582,
-      "sha256": "81e00b49b5dc8698b8cad687e3714076cecada61e17dab0393e3ba1f8f5ab022"
+      "last_minute_ms": 1798021260000,
+      "bytes": 214901,
+      "sha256": "e2f847f8b43050866aabfbc8163590e1bfad6553046b569f36fab1ee831353d9"
     },
     {
       "file": "data/hyperliquid/history/symbol=LITE/year=2026/month=05/candles.parquet",
@@ -3701,11 +3701,11 @@
     {
       "file": "data/hyperliquid/history/symbol=LITE/year=2026/month=12/candles.parquet",
       "symbol": "LITE",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 475057,
-      "sha256": "205c02f2976ad804ef5636e3e958b58d82d7af5d81a39ad4e40068d91682492c"
+      "last_minute_ms": 1798024320000,
+      "bytes": 481101,
+      "sha256": "7cf2a21c4dbd1f40f1b06d8401d2eddb7e78d4b2b3b69a2c065989743b1fbf14"
     },
     {
       "file": "data/hyperliquid/history/symbol=LLY/year=2026/month=03/candles.parquet",
@@ -3791,11 +3791,11 @@
     {
       "file": "data/hyperliquid/history/symbol=LLY/year=2026/month=12/candles.parquet",
       "symbol": "LLY",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 303604,
-      "sha256": "dd843692d4a494054821b813a565fd7b0f1cad38be7935778451d39ac683fddd"
+      "last_minute_ms": 1798024320000,
+      "bytes": 308560,
+      "sha256": "92a1d88012853c6f81dfb39bd8a9851a4b8431fb4ef86261d539b6a98817b500"
     },
     {
       "file": "data/hyperliquid/history/symbol=LRCX/year=2026/month=10/candles.parquet",
@@ -3818,11 +3818,11 @@
     {
       "file": "data/hyperliquid/history/symbol=LRCX/year=2026/month=12/candles.parquet",
       "symbol": "LRCX",
-      "rows": 31916,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 235909,
-      "sha256": "8b01d272cb9520f62b4b24630343d90fd1429fe74ba03106f2fbb69b85e84d58"
+      "last_minute_ms": 1798024320000,
+      "bytes": 238669,
+      "sha256": "b48850d26afad25690542a839e3b67a56f569e7a3f37b3965efc7c80b3db99eb"
     },
     {
       "file": "data/hyperliquid/history/symbol=LYTE/year=2026/month=08/candles.parquet",
@@ -3863,29 +3863,29 @@
     {
       "file": "data/hyperliquid/history/symbol=LYTE/year=2026/month=12/candles.parquet",
       "symbol": "LYTE",
-      "rows": 31916,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998100000,
-      "bytes": 268241,
-      "sha256": "e9efcccacd017a480eb87963bd1515a04bf66d295c9467d68b20a955055cc53a"
+      "last_minute_ms": 1798024320000,
+      "bytes": 271616,
+      "sha256": "497194cdf0722dc3fbbd102fafb7e8fc1d92208432b14e73d9f33041e60a0ecb"
     },
     {
       "file": "data/hyperliquid/history/symbol=MAGS/year=2026/month=12/candles.parquet",
       "symbol": "MAGS",
-      "rows": 3922,
+      "rows": 4320,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797993720000,
-      "bytes": 28558,
-      "sha256": "7a4ba4d05d2741967128dfb9fad7ef9bc6dbc2fd83fcf16594b15023bb8d4387"
+      "last_minute_ms": 1798017600000,
+      "bytes": 30812,
+      "sha256": "f48324084c9b085519621bedec2c2395fe61d7bec254bb24ac810839401712f0"
     },
     {
       "file": "data/hyperliquid/history/symbol=MELI/year=2026/month=12/candles.parquet",
       "symbol": "MELI",
-      "rows": 1970,
+      "rows": 2570,
       "first_minute_ms": 1797849420000,
-      "last_minute_ms": 1797967560000,
-      "bytes": 14793,
-      "sha256": "dbdd2567eef790e780388c710471d14735abd86261f98416ea115d7ae77f9853"
+      "last_minute_ms": 1798003560000,
+      "bytes": 17624,
+      "sha256": "09f317c323d6f871ba12805ff35a8b80cb01ad0b483c3df999ecd5ef53c5eccb"
     },
     {
       "file": "data/hyperliquid/history/symbol=META/year=2025/month=11/candles.parquet",
@@ -4007,11 +4007,11 @@
     {
       "file": "data/hyperliquid/history/symbol=META/year=2026/month=12/candles.parquet",
       "symbol": "META",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 559083,
-      "sha256": "ce1fc2764d2c937946f1a615049a970ae14228a083a839864ffd3e87e9500a27"
+      "last_minute_ms": 1798024320000,
+      "bytes": 566242,
+      "sha256": "b1ed588fa85b92784e7faacb4f6088c1db610db0e8f2527ff90bb396b258e7c8"
     },
     {
       "file": "data/hyperliquid/history/symbol=MINIMAX/year=2026/month=06/candles.parquet",
@@ -4070,11 +4070,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MINIMAX/year=2026/month=12/candles.parquet",
       "symbol": "MINIMAX",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 573940,
-      "sha256": "03d46e099933466e6e865655ade034818a9f5225999ed6576c9393404950497d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 582144,
+      "sha256": "32499ebdf3bafdb114c04f039312036f3fe39e75a5b728ae7f00c74960638b8a"
     },
     {
       "file": "data/hyperliquid/history/symbol=MRNA/year=2026/month=08/candles.parquet",
@@ -4115,11 +4115,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MRNA/year=2026/month=12/candles.parquet",
       "symbol": "MRNA",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 433248,
-      "sha256": "255836d0f7561e074040fc363a109dcf0c577948e1996cec1c96e3e9f8c5d427"
+      "last_minute_ms": 1798024320000,
+      "bytes": 438304,
+      "sha256": "46e9304c8969343ba6e840cd1c778d5f56d8bbaf2d7fd99551a6ab1d3b288eeb"
     },
     {
       "file": "data/hyperliquid/history/symbol=MRVL/year=2026/month=05/candles.parquet",
@@ -4187,11 +4187,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MRVL/year=2026/month=12/candles.parquet",
       "symbol": "MRVL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 437912,
-      "sha256": "ed23d52ec5508855d33f30cbbdc6d76d71b3e91bf54aa8fb88c326b8f1315b82"
+      "last_minute_ms": 1798024320000,
+      "bytes": 443317,
+      "sha256": "f1fa71d60cdc34091b9ec54862f6eadc58f3d3acf1ac8ef39a98dda2769a687d"
     },
     {
       "file": "data/hyperliquid/history/symbol=MSFT/year=2025/month=11/candles.parquet",
@@ -4313,11 +4313,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MSFT/year=2026/month=12/candles.parquet",
       "symbol": "MSFT",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 507607,
-      "sha256": "ac984e7249cbcb4a3897e165f8972fa1be260813c338fe44cad84432ce737c50"
+      "last_minute_ms": 1798024320000,
+      "bytes": 513596,
+      "sha256": "3ac78033c495eb999d70f130c81bbe082643d908e647688e245636743176f4a6"
     },
     {
       "file": "data/hyperliquid/history/symbol=MSTR/year=2025/month=12/candles.parquet",
@@ -4430,11 +4430,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MSTR/year=2026/month=12/candles.parquet",
       "symbol": "MSTR",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 680832,
-      "sha256": "34bfd968eb37af437a9f57552ca7864cb70dda998440ce470dceb7ffd98b024f"
+      "last_minute_ms": 1798024320000,
+      "bytes": 688090,
+      "sha256": "6e14555196f490e0ebebdfb323341584037016792f5390672c5481c80de3bc5e"
     },
     {
       "file": "data/hyperliquid/history/symbol=MU/year=2025/month=12/candles.parquet",
@@ -4547,11 +4547,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MU/year=2026/month=12/candles.parquet",
       "symbol": "MU",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 646562,
-      "sha256": "cd9e72bb761187e5dc19784b166a39d40b5f64969913573aca61d13614ff7b32"
+      "last_minute_ms": 1798024320000,
+      "bytes": 653674,
+      "sha256": "a8766042a3aa8e6b6ad1b94e930b59d7072a9b3e77996e10ab5400bfd1d25112"
     },
     {
       "file": "data/hyperliquid/history/symbol=MUU/year=2026/month=11/candles.parquet",
@@ -4565,11 +4565,11 @@
     {
       "file": "data/hyperliquid/history/symbol=MUU/year=2026/month=12/candles.parquet",
       "symbol": "MUU",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 418078,
-      "sha256": "b75ca695e9c4a6b90e3f922f45dac87fd6cf3fd19c0289c99b42719af9c8dd30"
+      "last_minute_ms": 1798024320000,
+      "bytes": 423588,
+      "sha256": "9bc15f8df79b204ef056ecadf9c793bb572f288c04266e0c663b8641f071b888"
     },
     {
       "file": "data/hyperliquid/history/symbol=NATGAS/year=2026/month=01/candles.parquet",
@@ -4673,11 +4673,11 @@
     {
       "file": "data/hyperliquid/history/symbol=NATGAS/year=2026/month=12/candles.parquet",
       "symbol": "NATGAS",
-      "rows": 31914,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997980000,
-      "bytes": 518697,
-      "sha256": "f84a6f7d32895360d486a37cc7c36f781ea3c1e2f917c29e767e438acc2435b5"
+      "last_minute_ms": 1798024320000,
+      "bytes": 524818,
+      "sha256": "b14959975a198dc2a53437da2ee4b56f806057bba9646a96c76b3c368f8d161e"
     },
     {
       "file": "data/hyperliquid/history/symbol=NBIS/year=2026/month=06/candles.parquet",
@@ -4736,20 +4736,20 @@
     {
       "file": "data/hyperliquid/history/symbol=NBIS/year=2026/month=12/candles.parquet",
       "symbol": "NBIS",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 612757,
-      "sha256": "9a69413f0a227abd915bf0431781a762e9b5855e1ee7ab8c2231e215b249e9e7"
+      "last_minute_ms": 1798024320000,
+      "bytes": 620442,
+      "sha256": "a6321d28a6b059f905898e7385bb12e99d224325b27d5daa303cf3b752f4d89b"
     },
     {
       "file": "data/hyperliquid/history/symbol=NCLD/year=2026/month=12/candles.parquet",
       "symbol": "NCLD",
-      "rows": 3985,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797997500000,
-      "bytes": 39483,
-      "sha256": "82f9c2c024db011dc69c749451c5f0637fc4ec638bcc67c92110c432c53a9875"
+      "last_minute_ms": 1798024320000,
+      "bytes": 42175,
+      "sha256": "4c7a9915308d600088643d6a00f3a045e58a60dc676c40e6f8e1126128952000"
     },
     {
       "file": "data/hyperliquid/history/symbol=NET/year=2026/month=08/candles.parquet",
@@ -4790,11 +4790,11 @@
     {
       "file": "data/hyperliquid/history/symbol=NET/year=2026/month=12/candles.parquet",
       "symbol": "NET",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 473025,
-      "sha256": "7299ad0fa31329a9fe4533569414053ac7d8f377f1552fb8228b15a8119b6182"
+      "last_minute_ms": 1798024320000,
+      "bytes": 479072,
+      "sha256": "10daf5ada6154a0d4aa3bd3a7381920335b4a5cf737832a86013a80a4ca00d8e"
     },
     {
       "file": "data/hyperliquid/history/symbol=NFLX/year=2025/month=12/candles.parquet",
@@ -4907,20 +4907,20 @@
     {
       "file": "data/hyperliquid/history/symbol=NFLX/year=2026/month=12/candles.parquet",
       "symbol": "NFLX",
-      "rows": 31889,
+      "rows": 32351,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797996480000,
-      "bytes": 392125,
-      "sha256": "dd9364b9969dc109d90aacb04461e2aa490ce498722e1981cac5983a7c4090b0"
+      "last_minute_ms": 1798024200000,
+      "bytes": 395947,
+      "sha256": "21d1b49ddcb2edfd993e2dc19c052494dfe9c38f0b8231aa47d05dd55f41faf5"
     },
     {
       "file": "data/hyperliquid/history/symbol=NIFTY/year=2026/month=12/candles.parquet",
       "symbol": "NIFTY",
-      "rows": 3925,
+      "rows": 4426,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797993900000,
-      "bytes": 24639,
-      "sha256": "7be630a69b12e81d621003cff8cda1e7b6f7ffa77cd6ee06d24f0ddc50282c4e"
+      "last_minute_ms": 1798023960000,
+      "bytes": 27449,
+      "sha256": "04ad36d7b4efa6574a20c46f5e00d8b8978e89720c074c105818dc006f95c91f"
     },
     {
       "file": "data/hyperliquid/history/symbol=NOK/year=2026/month=06/candles.parquet",
@@ -4979,11 +4979,11 @@
     {
       "file": "data/hyperliquid/history/symbol=NOK/year=2026/month=12/candles.parquet",
       "symbol": "NOK",
-      "rows": 31910,
+      "rows": 32339,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997740000,
-      "bytes": 311490,
-      "sha256": "67e107181fb65f668328ce6dbb5c46224272b6ab9754b76163aca5b3263f2ed0"
+      "last_minute_ms": 1798023480000,
+      "bytes": 314655,
+      "sha256": "33bba7ab936fa821fdf0f59ab276858f9b38d690bc55f8737d936d60926646dd"
     },
     {
       "file": "data/hyperliquid/history/symbol=NOW/year=2026/month=06/candles.parquet",
@@ -5042,20 +5042,20 @@
     {
       "file": "data/hyperliquid/history/symbol=NOW/year=2026/month=12/candles.parquet",
       "symbol": "NOW",
-      "rows": 31884,
+      "rows": 32350,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797996180000,
-      "bytes": 308748,
-      "sha256": "764ee350f6ad506497328ecd6fd3f866f4722d4b9fa09528e238f8040f3d9487"
+      "last_minute_ms": 1798024140000,
+      "bytes": 311392,
+      "sha256": "b14d798c666aed90efbf17606a914cbc754080cdcafca96db9ae0f81bd9749f7"
     },
     {
       "file": "data/hyperliquid/history/symbol=NU/year=2026/month=12/candles.parquet",
       "symbol": "NU",
-      "rows": 2226,
+      "rows": 2585,
       "first_minute_ms": 1797858060000,
-      "last_minute_ms": 1797991560000,
-      "bytes": 16249,
-      "sha256": "497b18268710aa4a2f2323b2755c7eeec0295a3a05be6ea12a1767d904c8d3fd"
+      "last_minute_ms": 1798013100000,
+      "bytes": 17940,
+      "sha256": "0446b1fb2184b6ab99e1151491c535823ec789659212db13bef2e269701facac"
     },
     {
       "file": "data/hyperliquid/history/symbol=NVDA/year=2025/month=11/candles.parquet",
@@ -5177,11 +5177,11 @@
     {
       "file": "data/hyperliquid/history/symbol=NVDA/year=2026/month=12/candles.parquet",
       "symbol": "NVDA",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 568261,
-      "sha256": "d968e58241f0a60f8dfbfe5ce6ded63e3775d3885b81ba0032de1d07030d824d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 575300,
+      "sha256": "53e3d8c5c4259f1c747580d445dc0133d52da4d33340d700e9b902264eb641aa"
     },
     {
       "file": "data/hyperliquid/history/symbol=ORCL/year=2025/month=12/candles.parquet",
@@ -5294,11 +5294,11 @@
     {
       "file": "data/hyperliquid/history/symbol=ORCL/year=2026/month=12/candles.parquet",
       "symbol": "ORCL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 548314,
-      "sha256": "9a11c356a4d4a437b3b0d3ff768f33fdc07b8bc50accfaabc68ad46b40eefecf"
+      "last_minute_ms": 1798024320000,
+      "bytes": 553888,
+      "sha256": "835987bec3054fbc722e31f14eec8f526516c07b7cb4feab47ecd934bdafa98b"
     },
     {
       "file": "data/hyperliquid/history/symbol=OURA/year=2026/month=09/candles.parquet",
@@ -5339,11 +5339,11 @@
     {
       "file": "data/hyperliquid/history/symbol=PALLADIUM/year=2026/month=12/candles.parquet",
       "symbol": "PALLADIUM",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 45250,
-      "sha256": "804272227a947bdc821548b01e9830913132ec566ed98b5672424a0be5fc413b"
+      "last_minute_ms": 1798024320000,
+      "bytes": 49962,
+      "sha256": "1f23d7a2f5b3eac02c01b690a3e8e31bd0cf79040683e735d86a7588b2e5f9bd"
     },
     {
       "file": "data/hyperliquid/history/symbol=PANW/year=2026/month=11/candles.parquet",
@@ -5357,20 +5357,20 @@
     {
       "file": "data/hyperliquid/history/symbol=PANW/year=2026/month=12/candles.parquet",
       "symbol": "PANW",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 372442,
-      "sha256": "45b3c5d03ac66838df39e743eb2be1bcda27674f64921a33973a5594ab68abd4"
+      "last_minute_ms": 1798024320000,
+      "bytes": 377980,
+      "sha256": "8a73cfca2dfae74d5f1aa377bcce824cd0eb9bd2bc771b3d47d90c7f980a0d5d"
     },
     {
       "file": "data/hyperliquid/history/symbol=PLATINUM/year=2026/month=12/candles.parquet",
       "symbol": "PLATINUM",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 51575,
-      "sha256": "97553a14c12be3d3d11af4a9937b0bf939cfcb4c669953e7ecb9aead6ec3cadb"
+      "last_minute_ms": 1798024320000,
+      "bytes": 56681,
+      "sha256": "9ac28d48792e11794e27b01cf69e65d98032d92a4f2d75bfe6def8a29881b97b"
     },
     {
       "file": "data/hyperliquid/history/symbol=PLTR/year=2025/month=11/candles.parquet",
@@ -5492,20 +5492,20 @@
     {
       "file": "data/hyperliquid/history/symbol=PLTR/year=2026/month=12/candles.parquet",
       "symbol": "PLTR",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 408536,
-      "sha256": "5006172a885ad73e206e1d87c7cf124b76440ffb5374cf03236f019a5e44844f"
+      "last_minute_ms": 1798024320000,
+      "bytes": 414728,
+      "sha256": "e3196b84276f5ddd7d6f1b24c88a9d87261b5f5d5bf3b0dc571bd5232e9e4fbb"
     },
     {
       "file": "data/hyperliquid/history/symbol=PURRDAT/year=2026/month=12/candles.parquet",
       "symbol": "PURRDAT",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 97310,
-      "sha256": "949bcf06c27249c728eb5138f869bfebc0415d82651617a4b0c7d0c0705ee520"
+      "last_minute_ms": 1798024320000,
+      "bytes": 105298,
+      "sha256": "9d03602e8d2809fe29251ab69627bc3708be214823ba718f0ef20381c3c25a89"
     },
     {
       "file": "data/hyperliquid/history/symbol=QCOM/year=2026/month=06/candles.parquet",
@@ -5564,29 +5564,29 @@
     {
       "file": "data/hyperliquid/history/symbol=QCOM/year=2026/month=12/candles.parquet",
       "symbol": "QCOM",
-      "rows": 31918,
+      "rows": 32351,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 300679,
-      "sha256": "2d9a6ee4642bd8918b315fe72197614d99bbeb80d3a698909097d734b1e3000d"
+      "last_minute_ms": 1798024200000,
+      "bytes": 304155,
+      "sha256": "1496b8b6c8bd300c6591bfb1eca05498ccc899cc4b6448179c2f93a0a4504665"
     },
     {
       "file": "data/hyperliquid/history/symbol=QNT/year=2026/month=12/candles.parquet",
       "symbol": "QNT",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 66195,
-      "sha256": "0ecb8e9c553e991ff17c859d3d582faa2faa6a46c14377daf9bf3bdc356fa3ce"
+      "last_minute_ms": 1798024320000,
+      "bytes": 70912,
+      "sha256": "a6bc0378d17e9b75c6e0ddcc73a9cbce2b8d872b998bf273ff3b9bebf17b3a85"
     },
     {
       "file": "data/hyperliquid/history/symbol=RBLX/year=2026/month=12/candles.parquet",
       "symbol": "RBLX",
-      "rows": 11630,
+      "rows": 12069,
       "first_minute_ms": 1797299580000,
-      "last_minute_ms": 1797997320000,
-      "bytes": 98139,
-      "sha256": "42a7508fb6fe3724d46886dbc2494cc0b0a4907a1aee55d085c48ce8739a02e1"
+      "last_minute_ms": 1798023660000,
+      "bytes": 100955,
+      "sha256": "a280ffce377abbee495897353b249de1cea401f4162109d260de7ac0f98dd1a2"
     },
     {
       "file": "data/hyperliquid/history/symbol=RDDT/year=2026/month=08/candles.parquet",
@@ -5627,20 +5627,20 @@
     {
       "file": "data/hyperliquid/history/symbol=RDDT/year=2026/month=12/candles.parquet",
       "symbol": "RDDT",
-      "rows": 31843,
+      "rows": 32332,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797993720000,
-      "bytes": 254866,
-      "sha256": "ae9fcbfe3b32a8f1d7dcce41b62f1d19c9c6e0f4fcf4e2c66b9368b1a93da47f"
+      "last_minute_ms": 1798023060000,
+      "bytes": 257503,
+      "sha256": "c646033ea44297c4aedde8af7a6b2bf39ee3a69421ca7d0926bfb18ed86a5921"
     },
     {
       "file": "data/hyperliquid/history/symbol=RELIANCE/year=2026/month=12/candles.parquet",
       "symbol": "RELIANCE",
-      "rows": 3914,
+      "rows": 4410,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797993240000,
-      "bytes": 24946,
-      "sha256": "43710cd924dbd53976104497868d044e25238b4cf2f07177e4e0f6185c707060"
+      "last_minute_ms": 1798023000000,
+      "bytes": 27590,
+      "sha256": "61478986d0e0b96028bc97d3f3cbc885da7ba9c78452455e879d9e7fdf178218"
     },
     {
       "file": "data/hyperliquid/history/symbol=RIVN/year=2026/month=01/candles.parquet",
@@ -5744,11 +5744,11 @@
     {
       "file": "data/hyperliquid/history/symbol=RIVN/year=2026/month=12/candles.parquet",
       "symbol": "RIVN",
-      "rows": 31877,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797995760000,
-      "bytes": 249962,
-      "sha256": "bfb97c8e14a01c2049724697e12c930b8745f91863d884584afca68e49b1763d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 252823,
+      "sha256": "1b98fa1a5adb9ab6ecf8c42f92f44c4158052b8e8ba588874fc0245445fd5441"
     },
     {
       "file": "data/hyperliquid/history/symbol=RKLB/year=2026/month=05/candles.parquet",
@@ -5816,11 +5816,11 @@
     {
       "file": "data/hyperliquid/history/symbol=RKLB/year=2026/month=12/candles.parquet",
       "symbol": "RKLB",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 480387,
-      "sha256": "08e91e8dd8848cc4fd77811050e74fa8295850ce23d79b0485e2be09cf276af4"
+      "last_minute_ms": 1798024320000,
+      "bytes": 486294,
+      "sha256": "c02266a914c13d03bcdbeb41deedf5569e2d4eba0e2137c590bbafd98487d729"
     },
     {
       "file": "data/hyperliquid/history/symbol=SHAZ/year=2026/month=07/candles.parquet",
@@ -5870,38 +5870,38 @@
     {
       "file": "data/hyperliquid/history/symbol=SHAZ/year=2026/month=12/candles.parquet",
       "symbol": "SHAZ",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 449638,
-      "sha256": "b85a48d117dd5791437b8721b14319c77b56b81017e9703f9715ad5ef295e48d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 453848,
+      "sha256": "bdbfc2112c9a358d9a864e40eafb53fff73b5d5b25edb9ee5806ffaa5bab8d7b"
     },
     {
       "file": "data/hyperliquid/history/symbol=SHEIN/year=2026/month=12/candles.parquet",
       "symbol": "SHEIN",
-      "rows": 3997,
+      "rows": 4429,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 45859,
-      "sha256": "ba7b7689091b5ca510cebc1d87bb5bbd643c00985882c6460a3a07b50a3d348f"
+      "last_minute_ms": 1798024140000,
+      "bytes": 52495,
+      "sha256": "226799cc6f69d680e7e71434af3c2388f4565f27b2e5e86a0c6e989ec06175c6"
     },
     {
       "file": "data/hyperliquid/history/symbol=SILVER/year=2026/month=12/candles.parquet",
       "symbol": "SILVER",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 81548,
-      "sha256": "fd65533215ef0d42d20f968ab1f7184fef6857b4a03f95002438d688d25f4f5d"
+      "last_minute_ms": 1798024320000,
+      "bytes": 89046,
+      "sha256": "32899ce08daa0b95c4f958fd145b1e242770339cf95b9085cae3d256f0fae793"
     },
     {
       "file": "data/hyperliquid/history/symbol=SKHX/year=2026/month=12/candles.parquet",
       "symbol": "SKHX",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 93240,
-      "sha256": "be3dce78889422da5db7467fcd1f8fef3b7dab649b48aa36da9b85b27ec072d5"
+      "last_minute_ms": 1798024320000,
+      "bytes": 102629,
+      "sha256": "39a8e0bdb1b34278699787a99fe1ae4a2ae5c736082163e9d8d296ddb1be474b"
     },
     {
       "file": "data/hyperliquid/history/symbol=SKHY/year=2026/month=07/candles.parquet",
@@ -5951,20 +5951,20 @@
     {
       "file": "data/hyperliquid/history/symbol=SKHY/year=2026/month=12/candles.parquet",
       "symbol": "SKHY",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 476974,
-      "sha256": "5dc0d9ca176285ab8ec8db18b25cd75465984b672e5683a94c295eadcdf13514"
+      "last_minute_ms": 1798024320000,
+      "bytes": 482967,
+      "sha256": "6230fb0e7574c3e1856f2427cf91f703329d208e842074b4be7456777f8ac728"
     },
     {
       "file": "data/hyperliquid/history/symbol=SMCI/year=2026/month=12/candles.parquet",
       "symbol": "SMCI",
-      "rows": 28167,
+      "rows": 28658,
       "first_minute_ms": 1796301420000,
-      "last_minute_ms": 1797991380000,
-      "bytes": 179390,
-      "sha256": "82a77afcbdb4834923f6f03ff8c4c4a5b55096555885930bef6a07f9feb36eec"
+      "last_minute_ms": 1798020840000,
+      "bytes": 181782,
+      "sha256": "34c1057fe15f6c59928f7e381bdb5a5a8fc1c4fa82be0ba810beb59c056ee095"
     },
     {
       "file": "data/hyperliquid/history/symbol=SMH/year=2026/month=07/candles.parquet",
@@ -6014,20 +6014,20 @@
     {
       "file": "data/hyperliquid/history/symbol=SMH/year=2026/month=12/candles.parquet",
       "symbol": "SMH",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 372057,
-      "sha256": "f8a2844e7b247f9d3c6f55ce6502f4e7c1d36373aec1fdbec7590c87878eaf29"
+      "last_minute_ms": 1798024320000,
+      "bytes": 376500,
+      "sha256": "e3cde3d7365095229e025058902c67ecb5152455ec5414b66acb16ceb7f1d462"
     },
     {
       "file": "data/hyperliquid/history/symbol=SMSN/year=2026/month=12/candles.parquet",
       "symbol": "SMSN",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 71498,
-      "sha256": "427010ab2d67cb46a45f8e3350c47887efe04949d914fff459833dc0cd09d8df"
+      "last_minute_ms": 1798024320000,
+      "bytes": 78282,
+      "sha256": "10bdb7dfbc487727d386e47ccad61699cf7799ab2db78930aaf8b566450909ce"
     },
     {
       "file": "data/hyperliquid/history/symbol=SNDK/year=2026/month=01/candles.parquet",
@@ -6131,20 +6131,20 @@
     {
       "file": "data/hyperliquid/history/symbol=SNDK/year=2026/month=12/candles.parquet",
       "symbol": "SNDK",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 694682,
-      "sha256": "f0117774c3a1c6acdf8f5124c85307378f0d5150230483abf7eeefdf0e1eb362"
+      "last_minute_ms": 1798024320000,
+      "bytes": 702213,
+      "sha256": "29bd1d684dbcc3fbfda8d0e59cb18b88b72ce6772740f273c3ef57207b261ae4"
     },
     {
       "file": "data/hyperliquid/history/symbol=SNOW/year=2026/month=12/candles.parquet",
       "symbol": "SNOW",
-      "rows": 28157,
+      "rows": 28653,
       "first_minute_ms": 1796301600000,
-      "last_minute_ms": 1797990960000,
-      "bytes": 164678,
-      "sha256": "d625f63da603eb6559ad52f330a2d46232883930dd60f98d6f129e327b5136af"
+      "last_minute_ms": 1798020720000,
+      "bytes": 167016,
+      "sha256": "88ab826af23ead630b17d56e5d90130530fc694705c703949144640bfa3c68d3"
     },
     {
       "file": "data/hyperliquid/history/symbol=SNXX/year=2026/month=09/candles.parquet",
@@ -6176,20 +6176,20 @@
     {
       "file": "data/hyperliquid/history/symbol=SNXX/year=2026/month=12/candles.parquet",
       "symbol": "SNXX",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 592827,
-      "sha256": "924a0127ad47b5107d72fa1fab9c78bfa47edaf097f45769d9295a2f264b9479"
+      "last_minute_ms": 1798024320000,
+      "bytes": 598443,
+      "sha256": "7ce453621e839383995cd7d47ab5c732e2a2650f2b8d450bf9988bd168a00584"
     },
     {
       "file": "data/hyperliquid/history/symbol=SOFTBANK/year=2026/month=12/candles.parquet",
       "symbol": "SOFTBANK",
-      "rows": 3991,
+      "rows": 4431,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797997860000,
-      "bytes": 72047,
-      "sha256": "d1694f7182cf1bbcf602ad7a21cf334c72089137a5ebfcc7775a868bb60afea7"
+      "last_minute_ms": 1798024260000,
+      "bytes": 77103,
+      "sha256": "c6df5bc3ffbebf6a78f9183cb15415f0bcf13bca0a0cc8ef7f801f49b96cc903"
     },
     {
       "file": "data/hyperliquid/history/symbol=SOXL/year=2026/month=08/candles.parquet",
@@ -6230,11 +6230,11 @@
     {
       "file": "data/hyperliquid/history/symbol=SOXL/year=2026/month=12/candles.parquet",
       "symbol": "SOXL",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 707062,
-      "sha256": "2ef639d46aa81eeac3614d914737fa7a62be98df0e8b9c7b67e4f68d7ec534c8"
+      "last_minute_ms": 1798024320000,
+      "bytes": 715160,
+      "sha256": "fe3ddbae1327bd6934dbdc858cd24901755859aacf3c821784cd10552e083fe4"
     },
     {
       "file": "data/hyperliquid/history/symbol=SOXS/year=2026/month=11/candles.parquet",
@@ -6248,20 +6248,20 @@
     {
       "file": "data/hyperliquid/history/symbol=SOXS/year=2026/month=12/candles.parquet",
       "symbol": "SOXS",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 592411,
-      "sha256": "be3bf0976d72f03af30fd066ad569e2ef9c31a239d0b3bcd0203d97732a101d3"
+      "last_minute_ms": 1798024320000,
+      "bytes": 599372,
+      "sha256": "88c733ff3ed02cf0a1bae8d5b62d3c394e36d0cb5a6a21c52fefededfd880bdd"
     },
     {
       "file": "data/hyperliquid/history/symbol=SP500/year=2026/month=12/candles.parquet",
       "symbol": "SP500",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 69493,
-      "sha256": "25ccae21058b847efde2737693d2a2682bba27c853fecc524e9407395ff89fb1"
+      "last_minute_ms": 1798024320000,
+      "bytes": 75735,
+      "sha256": "9bc3d7938cb3e15bd54feb75d8ee2fd8f01b7fef22bc5b1426de85b17d926ae7"
     },
     {
       "file": "data/hyperliquid/history/symbol=SPCX/year=2026/month=05/candles.parquet",
@@ -6329,11 +6329,11 @@
     {
       "file": "data/hyperliquid/history/symbol=SPCX/year=2026/month=12/candles.parquet",
       "symbol": "SPCX",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 474260,
-      "sha256": "c76b83c94ee75539cd8d01336fc8cab1e38b33903f0c3f4abd58314ab5e70bf2"
+      "last_minute_ms": 1798024320000,
+      "bytes": 479951,
+      "sha256": "c752ed98aaa66c159c37212b83e33e1e2e45dd8d75d4bf0fee37894de1df6290"
     },
     {
       "file": "data/hyperliquid/history/symbol=STRC/year=2026/month=06/candles.parquet",
@@ -6392,38 +6392,38 @@
     {
       "file": "data/hyperliquid/history/symbol=STRC/year=2026/month=12/candles.parquet",
       "symbol": "STRC",
-      "rows": 31908,
+      "rows": 32334,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997620000,
-      "bytes": 393393,
-      "sha256": "c87705f6502a7a0643297438042a38c4eec8f48fc6ea30dc15ad94f53a428de1"
+      "last_minute_ms": 1798023180000,
+      "bytes": 397006,
+      "sha256": "618d6d5fd9155d179ed595c7afb28d233e0dc353ac65489a131a99ab289ac6d5"
     },
     {
       "file": "data/hyperliquid/history/symbol=STX/year=2026/month=12/candles.parquet",
       "symbol": "STX",
-      "rows": 3989,
+      "rows": 4371,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797997740000,
-      "bytes": 28455,
-      "sha256": "5fb5c15c9a82b961016e21f893c62af6841926cc4ab65d0d7e4f9116b82f7c41"
+      "last_minute_ms": 1798020660000,
+      "bytes": 30614,
+      "sha256": "a54736a65a4c00a67c0d4cb0b8b0f156dbf947ad23328b2bd72d4efc17856778"
     },
     {
       "file": "data/hyperliquid/history/symbol=TENCENT/year=2026/month=12/candles.parquet",
       "symbol": "TENCENT",
-      "rows": 1370,
+      "rows": 1785,
       "first_minute_ms": 1797915180000,
-      "last_minute_ms": 1797997320000,
-      "bytes": 15091,
-      "sha256": "c98f9547d2cca332ab2c9398ee0d15a5bf21178d12db5a865331fa5541736f67"
+      "last_minute_ms": 1798022220000,
+      "bytes": 17205,
+      "sha256": "4859ba07315c0093d8110226240ca7e73879cdc5f087832d4d12c6c3689bbbea"
     },
     {
       "file": "data/hyperliquid/history/symbol=TLT/year=2026/month=12/candles.parquet",
       "symbol": "TLT",
-      "rows": 3968,
+      "rows": 4426,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797996480000,
-      "bytes": 41154,
-      "sha256": "ec76bdfbb8387001e19035e9ef5a1039238597114db430dc9581b35764b4e62d"
+      "last_minute_ms": 1798023960000,
+      "bytes": 44920,
+      "sha256": "088c09e8f0d19014b4a74108615c476982033a8b938303f570bace68e10b5758"
     },
     {
       "file": "data/hyperliquid/history/symbol=TQQQ/year=2026/month=11/candles.parquet",
@@ -6437,11 +6437,11 @@
     {
       "file": "data/hyperliquid/history/symbol=TQQQ/year=2026/month=12/candles.parquet",
       "symbol": "TQQQ",
-      "rows": 31912,
+      "rows": 32344,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997860000,
-      "bytes": 316674,
-      "sha256": "f1d27bab5fa01f0b482912c0bbd946618034037d9d068c6436bbe974c1f0a62e"
+      "last_minute_ms": 1798023780000,
+      "bytes": 321117,
+      "sha256": "e21581864c202a45db51bc3dc6aade8ed077eb719070c3ff1ae2849b100a4fa6"
     },
     {
       "file": "data/hyperliquid/history/symbol=TSLA/year=2025/month=11/candles.parquet",
@@ -6563,11 +6563,11 @@
     {
       "file": "data/hyperliquid/history/symbol=TSLA/year=2026/month=12/candles.parquet",
       "symbol": "TSLA",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 552824,
-      "sha256": "0630090ec05821c1f7301703c6c9a07b27d9446f395ac8b0b325fdc8fdc1ac31"
+      "last_minute_ms": 1798024320000,
+      "bytes": 558947,
+      "sha256": "2ef28c73eedeea7f5f99a9ae916a51ad69235005ae4600be63d2214a549e3aba"
     },
     {
       "file": "data/hyperliquid/history/symbol=TSM/year=2026/month=02/candles.parquet",
@@ -6662,11 +6662,11 @@
     {
       "file": "data/hyperliquid/history/symbol=TSM/year=2026/month=12/candles.parquet",
       "symbol": "TSM",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 490129,
-      "sha256": "674e28ecc4fb99a21b19d6f82c266818fb3339e9061297b5f244776109ccafce"
+      "last_minute_ms": 1798024320000,
+      "bytes": 495841,
+      "sha256": "3e7fb19fea0780cff914e1b040fc0784762f78bb0a9939c30affcc0e32e3b658"
     },
     {
       "file": "data/hyperliquid/history/symbol=TTWO/year=2026/month=11/candles.parquet",
@@ -6680,11 +6680,11 @@
     {
       "file": "data/hyperliquid/history/symbol=TTWO/year=2026/month=12/candles.parquet",
       "symbol": "TTWO",
-      "rows": 31899,
+      "rows": 32335,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997080000,
-      "bytes": 289045,
-      "sha256": "aab1338e02b8f3967aed5d796bc5138a1002a568ed5616ba020d7c83b13cd143"
+      "last_minute_ms": 1798023240000,
+      "bytes": 291794,
+      "sha256": "f5bf7908ac620f411f1bc7cc938675af235f3230b46d981e0508d9affa7ea918"
     },
     {
       "file": "data/hyperliquid/history/symbol=TWST/year=2026/month=10/candles.parquet",
@@ -6707,29 +6707,29 @@
     {
       "file": "data/hyperliquid/history/symbol=TWST/year=2026/month=12/candles.parquet",
       "symbol": "TWST",
-      "rows": 31918,
+      "rows": 32349,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 254849,
-      "sha256": "23b1ab3173ccf7dc8a10e037de8417e701c63e1f9a423c8427ec7c1ce8d95da9"
+      "last_minute_ms": 1798024080000,
+      "bytes": 258316,
+      "sha256": "c399273b03ec91e4566095acf1acd2ff13fcb16f8160c4d7993945913c4f796d"
     },
     {
       "file": "data/hyperliquid/history/symbol=U/year=2026/month=12/candles.parquet",
       "symbol": "U",
-      "rows": 2219,
+      "rows": 2612,
       "first_minute_ms": 1797862560000,
-      "last_minute_ms": 1797995640000,
-      "bytes": 23726,
-      "sha256": "42743c7c02c00eeeb887471f9f5ffa996d7fe7227b4de399636362bf0f653566"
+      "last_minute_ms": 1798019220000,
+      "bytes": 25615,
+      "sha256": "9ba1f6f44697d83cdbf73fb1fc279318974884519fb12fd36a438b090fcac25d"
     },
     {
       "file": "data/hyperliquid/history/symbol=UMC/year=2026/month=12/candles.parquet",
       "symbol": "UMC",
-      "rows": 3997,
+      "rows": 4358,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 33645,
-      "sha256": "7725b541c4eadd02f8632df3523e7e0c7d234676fa7e88ec30f47efa6cf80ccd"
+      "last_minute_ms": 1798019880000,
+      "bytes": 35972,
+      "sha256": "9640672619dedc0ef8f9eac9287f613081abe5f14adcf13ca04b5ae89f63f816"
     },
     {
       "file": "data/hyperliquid/history/symbol=UNITREE/year=2026/month=08/candles.parquet",
@@ -6770,11 +6770,11 @@
     {
       "file": "data/hyperliquid/history/symbol=UNITREE/year=2026/month=12/candles.parquet",
       "symbol": "UNITREE",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 396706,
-      "sha256": "c9bf82e608fc0e04cebf444be90d241883b7ee76ad91596731081587068bf7b5"
+      "last_minute_ms": 1798024320000,
+      "bytes": 404032,
+      "sha256": "d7e752e439b95582114aff3f940cd9cea3e926027a8aaee388f4da3da07f5cad"
     },
     {
       "file": "data/hyperliquid/history/symbol=URNM/year=2026/month=01/candles.parquet",
@@ -6878,11 +6878,11 @@
     {
       "file": "data/hyperliquid/history/symbol=URNM/year=2026/month=12/candles.parquet",
       "symbol": "URNM",
-      "rows": 31918,
+      "rows": 32329,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 276275,
-      "sha256": "d8fbecdc0b3c2fcf8063344ab6a1c53e84a7c5c602a947f61b1ad8bf63a531ad"
+      "last_minute_ms": 1798022880000,
+      "bytes": 278759,
+      "sha256": "05aa49e031233fc636572f55672df0eaadd3c676c30ed322f8ed74cc31340e90"
     },
     {
       "file": "data/hyperliquid/history/symbol=USAR/year=2026/month=01/candles.parquet",
@@ -6986,11 +6986,11 @@
     {
       "file": "data/hyperliquid/history/symbol=USAR/year=2026/month=12/candles.parquet",
       "symbol": "USAR",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 612827,
-      "sha256": "67a713c295f4944da3a2af6e66f123eb728aa090e492800e2c467149dfa6e199"
+      "last_minute_ms": 1798024320000,
+      "bytes": 622598,
+      "sha256": "da137a38c9c11b4d921e739f98adc7fc6b2145b58ec1af135a964a6844a75f80"
     },
     {
       "file": "data/hyperliquid/history/symbol=WDC/year=2026/month=06/candles.parquet",
@@ -7049,20 +7049,20 @@
     {
       "file": "data/hyperliquid/history/symbol=WDC/year=2026/month=12/candles.parquet",
       "symbol": "WDC",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 467086,
-      "sha256": "4fa136bcccec28696e367d8efd3bd08f7343337238f0e6cd480acb38b12c7f90"
+      "last_minute_ms": 1798024320000,
+      "bytes": 472943,
+      "sha256": "cd53ae8260fe1dd5def9aab5899cffe6c74083ddaccd78c74644ee03edfbd754"
     },
     {
       "file": "data/hyperliquid/history/symbol=WULF/year=2026/month=12/candles.parquet",
       "symbol": "WULF",
-      "rows": 3969,
+      "rows": 4413,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797996540000,
-      "bytes": 37931,
-      "sha256": "f22cefb519febe6576ce3a166d640d1699c0a5149245267ed2903070a0184f1b"
+      "last_minute_ms": 1798023180000,
+      "bytes": 40764,
+      "sha256": "887a50e2d3c12bb5b08111d7a24875f438fa7d9eea8ad9e10939e110f5bab7ab"
     },
     {
       "file": "data/hyperliquid/history/symbol=XBI/year=2026/month=08/candles.parquet",
@@ -7103,11 +7103,11 @@
     {
       "file": "data/hyperliquid/history/symbol=XBI/year=2026/month=12/candles.parquet",
       "symbol": "XBI",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 206408,
-      "sha256": "e6111d84dd1b5a89d3e84079935329cf3d92ec7c0d2a1e56c56beda0988a2e18"
+      "last_minute_ms": 1798024320000,
+      "bytes": 209398,
+      "sha256": "c74be1124b3f35768da559aa60a9b2d98cd8162ebbf4e7164581dc60275f362d"
     },
     {
       "file": "data/hyperliquid/history/symbol=XLE/year=2026/month=05/candles.parquet",
@@ -7175,20 +7175,20 @@
     {
       "file": "data/hyperliquid/history/symbol=XLE/year=2026/month=12/candles.parquet",
       "symbol": "XLE",
-      "rows": 31918,
+      "rows": 32352,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 289334,
-      "sha256": "4fddca5354f496f4f6ccdc8691bcc8de3b91e0466b03e68480aa8f2592d6081c"
+      "last_minute_ms": 1798024260000,
+      "bytes": 293325,
+      "sha256": "49e850486355b4abe9957e044dc4616020674496d3c1b256e317e9db8d98f638"
     },
     {
       "file": "data/hyperliquid/history/symbol=XYZ100/year=2026/month=12/candles.parquet",
       "symbol": "XYZ100",
-      "rows": 3997,
+      "rows": 4432,
       "first_minute_ms": 1797758460000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 74470,
-      "sha256": "2fbdbae0adfa8195ca70ccf94368cf81e3c06aa6b191a3bfb6fb08b617e8e3b1"
+      "last_minute_ms": 1798024320000,
+      "bytes": 82067,
+      "sha256": "e3b79bc81ea8d26cfefe60b4698f7f067ce96439e4bff4365e74767df546d715"
     },
     {
       "file": "data/hyperliquid/history/symbol=ZHIPU/year=2026/month=06/candles.parquet",
@@ -7247,11 +7247,11 @@
     {
       "file": "data/hyperliquid/history/symbol=ZHIPU/year=2026/month=12/candles.parquet",
       "symbol": "ZHIPU",
-      "rows": 31918,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797998220000,
-      "bytes": 637649,
-      "sha256": "4cecf6a32290af88db97521d8e8aa0fce5e4e8d34fa729a1eb3bf28be91a05c6"
+      "last_minute_ms": 1798024320000,
+      "bytes": 646703,
+      "sha256": "2ba92e8c1c0e368fb7ff09db199d7d3a942551c41ed6f1f51087cf177996da70"
     },
     {
       "file": "data/hyperliquid/history/symbol=ZM/year=2026/month=05/candles.parquet",
@@ -7319,11 +7319,11 @@
     {
       "file": "data/hyperliquid/history/symbol=ZM/year=2026/month=12/candles.parquet",
       "symbol": "ZM",
-      "rows": 31898,
+      "rows": 32353,
       "first_minute_ms": 1796083200000,
-      "last_minute_ms": 1797997020000,
-      "bytes": 246365,
-      "sha256": "9e51a69318d1da188ecdb7bc301275e2a341b175ef60d23052b024ff96b3b423"
+      "last_minute_ms": 1798024320000,
+      "bytes": 248645,
+      "sha256": "858227c0820072f5d32253af6ff9a6bf410e52e98e946a488073d88e5c23c2b1"
     }
   ]
 }
